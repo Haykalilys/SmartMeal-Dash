@@ -1,0 +1,446 @@
+/* assets/custom.css — SmartMeal Health Dash */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Lora:wght@400;600;700&display=swap');
+@import url('https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css');
+
+*, body { font-family: 'DM Sans', sans-serif; }
+
+/* ── Shell ─────────────────────────────── */
+.app-shell {
+  display: flex;
+  min-height: 100vh;
+  background: #F7F8FA;
+}
+
+/* ── Sidebar ─────────────────────────────── */
+.sidebar {
+  width: 240px;
+  min-width: 240px;
+  background: #ffffff;
+  border-right: 1px solid #E8EAF0;
+  box-shadow: 2px 0 12px rgba(0,0,0,0.05);
+  display: flex;
+  flex-direction: column;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+.sidebar-logo { padding: 28px 20px 16px; border-bottom: 1px solid #F0F1F5; }
+.sidebar-title { font-family: 'Lora', serif; font-size: 20px; font-weight: 700; color: #16a34a; margin: 0; }
+.sidebar-sub   { font-size: 11px; color: #9CA3AF; margin: 2px 0 0; }
+
+.sidebar-user  { margin: 12px; padding: 10px 14px; background: #F9FAFB; border-radius: 10px; border: 1px solid #E5E7EB; }
+.sidebar-uname { font-weight: 600; color: #111827; font-size: 13px; }
+.sidebar-urole { font-size: 11px; color: #9CA3AF; }
+
+.sidebar-nav   { flex: 1; padding: 8px 0; }
+
+/* Nav links — override Bootstrap */
+.sidebar-link {
+  display: block;
+  padding: 10px 20px !important;
+  color: #6B7280 !important;
+  font-size: 14px !important;
+  font-weight: 500 !important;
+  border-left: 3px solid transparent !important;
+  border-radius: 0 !important;
+  transition: all 0.18s ease !important;
+  text-decoration: none !important;
+}
+.sidebar-link:hover {
+  background: #F0FDF4 !important;
+  color: #16a34a !important;
+  border-left-color: #86efac !important;
+}
+.sidebar-link.active {
+  background: #F0FDF4 !important;
+  color: #16a34a !important;
+  font-weight: 600 !important;
+  border-left-color: #16a34a !important;
+}
+
+.sb-info {
+  margin: 8px 12px;
+  padding: 10px 12px;
+  background: #F9FAFB;
+  border: 1px solid #E5E7EB;
+  border-radius: 10px;
+  font-size: 11px;
+  color: #9CA3AF;
+  line-height: 1.9;
+}
+.sb-info p { margin: 0; }
+
+.sidebar-logout { padding: 8px 12px 20px; }
+
+/* ── Main content ─────────────────────────────── */
+.main-content {
+  flex: 1;
+  overflow-y: auto;
+}
+.page-body {
+  padding: 32px 40px 60px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* ── Page header ─────────────────────────────── */
+.page-header { margin-bottom: 28px; }
+.page-header h2 {
+  font-family: 'Lora', serif;
+  font-size: 26px; font-weight: 700; color: #111827; margin: 0 0 4px;
+}
+.page-header p { font-size: 14px; color: #6B7280; margin: 0; }
+
+/* ── Metric cards ─────────────────────────────── */
+.metric-label { font-size: 12px; color: #6B7280; margin-bottom: 4px; }
+.metric-val   { font-size: 24px; font-weight: 700; color: #111827; }
+
+/* ── BMI card ─────────────────────────────── */
+.bmi-card {
+  background: #ffffff; border-radius: 16px; padding: 24px;
+  border: 1px solid #E5E7EB; text-align: center;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+}
+.bmi-label { font-size: 11px; color: #9CA3AF; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 10px; }
+.bmi-num   { font-family: 'Lora', serif; font-size: 52px; font-weight: 700; line-height: 1; }
+
+.info-box {
+  background: #ffffff; border-radius: 16px; padding: 20px 24px;
+  border: 1px solid #E5E7EB; box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+  height: 100%;
+}
+.info-label { font-size: 12px; color: #9CA3AF; margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.5px; font-weight: 600; }
+.info-text  { font-size: 14px; color: #374151; line-height: 1.6; margin-bottom: 12px; }
+
+/* ── Pills ─────────────────────────────── */
+.pill {
+  display: inline-flex; align-items: center; gap: 4px;
+  background: #F3F4F6; border: 1px solid #E5E7EB;
+  border-radius: 20px; padding: 4px 10px;
+  font-size: 12px; color: #4B5563; margin: 3px 2px;
+}
+
+/* ── Food card ─────────────────────────────── */
+.food-card{
+    border-radius:16px;
+    border:1px solid #E5E7EB;
+    box-shadow:0 1px 4px rgba(0,0,0,0.06);
+    transition:0.2s;
+    background:#fff;
+}
+
+.food-card:hover{
+    transform:translateY(-2px);
+    box-shadow:0 8px 24px rgba(0,0,0,0.08);
+}
+
+.food-title{
+    font-weight:700;
+    margin-bottom:8px;
+    color:#111827;
+}
+
+.favorite-icon{
+    font-size:22px;
+}
+
+.pill{
+    display:inline-block;
+    padding:5px 12px;
+    border-radius:999px;
+    background:#F3F4F6;
+    margin:3px;
+    font-size:12px;
+    border:1px solid #E5E7EB;
+}
+
+.detail-panel{
+    background:#F9FAFB;
+    padding:14px;
+    border-radius:12px;
+    border:1px solid #E5E7EB;
+}
+
+.detail-title{
+    font-size:12px;
+    font-weight:700;
+    margin-bottom:10px;
+    color:#6B7280;
+    text-transform:uppercase;
+}
+
+.detail-value{
+    font-weight:600;
+    color:#111827;
+}
+
+.card-btn{
+    border-radius:10px !important;
+    font-weight:600 !important;
+}
+
+.card-btn:hover{
+    transform:translateY(-1px);
+}
+
+/* ── Buttons ─────────────────────────────── */
+.btn-success {
+  background: #16a34a !important; border-color: #16a34a !important;
+  font-weight: 600 !important;
+}
+.btn-success:hover {
+  background: #15803d !important; border-color: #15803d !important;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(22,163,74,0.25) !important;
+}
+
+/* ── Tabs ─────────────────────────────── */
+.nav-tabs { border-bottom: 2px solid #E5E7EB;
+position: relative;
+z-index: 10; }
+.nav-tabs .nav-link { color: #6B7280; font-size: 13px; font-weight: 500; }
+.nav-tabs .nav-link.active { color: #16a34a; border-color: #16a34a; font-weight: 600; }
+
+/* ── Login ─────────────────────────────── */
+.login-wrap {
+  min-height: 100vh; display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  background: #F7F8FA; padding: 40px 20px;
+}
+.login-logo   { text-align: center; margin-bottom: 32px; }
+.login-title  { font-family: 'Lora', serif; font-size: 38px; font-weight: 700; color: #16a34a; margin: 0 0 4px; }
+.login-sub    { font-size: 14px; color: #9CA3AF; white-space: pre-line; }
+.login-box    {
+  background: #ffffff; border-radius: 20px; padding: 36px;
+  border: 1px solid #E5E7EB; box-shadow: 0 4px 24px rgba(0,0,0,0.07);
+  width: 100%; max-width: 420px;
+  position: relative;
+  z-index: 1;
+  margin-top: 10px;
+  
+}
+
+/* ── Score report ─────────────────────────────── */
+.score-report {
+  background: #F9FAFB; border-radius: 10px; padding: 16px;
+  font-size: 13px; color: #374151; border: 1px solid #E5E7EB;
+}
+
+/* ── Mobile responsive ─────────────────────────────── */
+@media (max-width: 768px) {
+  .app-shell { flex-direction: column; }
+  .sidebar {
+    width: 100%;
+    min-width: 100%;
+    height: auto;
+    position: relative;
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding: 12px;
+  }
+  .sidebar-logo { padding: 8px 12px; border-bottom: none; }
+  .sidebar-nav  { display: flex; flex-direction: row; flex-wrap: wrap; flex: none; width: 100%; }
+  .sidebar-link { padding: 6px 14px !important; }
+  .sidebar-user, .sb-info, .sidebar-logout { display: none; }
+  .page-body    { padding: 20px 16px 40px; }
+}
+
+
+/* ============================================================
+   TAMBAHKAN SEMUA INI KE DALAM assets/custom.css ANDA
+   ============================================================ */
+
+/* ── Input labels (judul di atas input) ── */
+.form-label {
+    color: #374151 !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    margin-bottom: 6px !important;
+}
+.form-control, .form-select {
+    background: #fff !important;
+    border: 1.5px solid #D1D5DB !important;
+    border-radius: 10px !important;
+    color: #111827 !important;
+    font-size: 14px !important;
+}
+.form-control:focus, .form-select:focus {
+    border-color: #16a34a !important;
+    box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.12) !important;
+}
+
+/* ── Card buttons (Detail / Favorit / Simpan) ── */
+.btn-card {
+    background: #F9FAFB !important;
+    color: #374151 !important;
+    border: 1px solid #E5E7EB !important;
+    border-radius: 8px !important;
+    font-size: 13px !important;
+    font-weight: 500 !important;
+    padding: 7px 12px !important;
+    transition: all 0.18s ease !important;
+    box-shadow: none !important;
+}
+.btn-card:hover {
+    background: #F0FDF4 !important;
+    color: #16a34a !important;
+    border-color: #86efac !important;
+    transform: none !important;
+    box-shadow: none !important;
+}
+
+/* ── Food card ── */
+.food-card {
+    background: #ffffff;
+    border: 1px solid #E5E7EB !important;
+    border-radius: 16px !important;
+    padding: 18px 20px;
+    margin-bottom: 4px;
+    transition: all 0.2s ease;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04) !important;
+}
+.food-card:hover {
+    border-color: #86efac !important;
+    box-shadow: 0 4px 16px rgba(22, 163, 74, 0.1) !important;
+    transform: translateY(-1px);
+}
+.food-card .card-body {
+    padding: 0 !important;
+}
+.card-title-text {
+    font-size: 16px;
+    font-weight: 600;
+    color: #111827;
+}
+
+/* ── Pill ── */
+.pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    background: #F3F4F6;
+    border: 1px solid #E5E7EB;
+    border-radius: 20px;
+    padding: 4px 10px;
+    font-size: 12px;
+    color: #4B5563;
+    margin: 3px 2px;
+}
+
+/* ── Gizi bars ── */
+.gbar-wrap  { margin: 5px 0; }
+.gbar-top   { display: flex; justify-content: space-between; font-size: 12px; color: #6B7280; margin-bottom: 3px; }
+.gbar-bg    { height: 5px; background: #F3F4F6; border-radius: 99px; overflow: hidden; }
+.gbar-fill  { height: 100%; border-radius: 99px; }
+
+/* ── Badges ── */
+.badge-aman     { background: #DCFCE7 !important; color: #166534 !important; border-radius: 20px !important; font-size: 11px !important; font-weight: 600 !important; }
+.badge-hati     { background: #FEF3C7 !important; color: #92400E !important; border-radius: 20px !important; font-size: 11px !important; font-weight: 600 !important; }
+.badge-hindari  { background: #FEE2E2 !important; color: #991B1B !important; border-radius: 20px !important; font-size: 11px !important; font-weight: 600 !important; }
+.badge-kat      { background: #F3F4F6 !important; color: #4B5563 !important; border-radius: 20px !important; font-size: 11px !important; font-weight: 600 !important; }
+.badge-tkpi     { background: #EDE9FE !important; color: #5B21B6 !important; border-radius: 20px !important; font-size: 11px !important; font-weight: 600 !important; }
+.badge-catering { background: #DBEAFE !important; color: #1E40AF !important; border-radius: 20px !important; font-size: 11px !important; font-weight: 600 !important; }
+
+/* ── BMI card ── */
+.bmi-card {
+    background: #fff;
+    border-radius: 16px;
+    padding: 24px;
+    border: 1px solid #E5E7EB;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+    text-align: center;
+}
+.bmi-label {
+    font-size: 11px;
+    color: #9CA3AF;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+.bmi-num {
+    font-size: 52px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+/* ── Info box (di sebelah BMI) ── */
+.info-box {
+    background: #fff;
+    border-radius: 16px;
+    padding: 20px 24px;
+    border: 1px solid #E5E7EB;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+}
+.info-label {
+    font-size: 12px;
+    color: #9CA3AF;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-weight: 600;
+}
+.info-text {
+    font-size: 14px;
+    color: #374151;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+/* ── Detail panel ── */
+.detail-panel {
+    background: #F9FAFB;
+    border-radius: 12px;
+    padding: 16px 18px;
+    margin-top: 8px;
+    border: 1px solid #E5E7EB;
+    margin-bottom: 12px;
+}
+.detail-title {
+    font-size: 12px;
+    font-weight: 700;
+    color: #6B7280;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 10px;
+}
+.gizi-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    margin-bottom: 14px;
+}
+.gizi-cell {
+    background: #fff;
+    border: 1px solid #E5E7EB;
+    border-radius: 8px;
+    padding: 8px 10px;
+    text-align: center;
+}
+.gizi-cell-label { font-size: 11px; color: #9CA3AF; }
+.gizi-cell-val   { font-weight: 700; font-size: 15px; color: #111827; }
+
+/* ── Info grid 2-col (dalam detail panel) ── */
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 14px;
+}
+.info-grid-item label { font-size: 11px; color: #9CA3AF; margin-bottom: 2px; display: block; }
+.info-grid-item span  { font-weight: 600; color: #111827; font-size: 14px; }
+
+/* ── Label kesesuaian diet ── */
+.label-row { display: flex; align-items: center; margin-bottom: 6px; gap: 8px; }
+.label-penyakit { font-size: 12px; color: #6B7280; min-width: 120px; display: inline-block; }
+
+/* ── Section heading & divider ── */
+.section-heading { font-size: 20px; font-weight: 700; color: #111827; }
+.section-divider { height: 1px; background: linear-gradient(to right, #E5E7EB, transparent); margin: 28px 0 24px; }
+
+/* ── Meal plan card header ── */
+.plan-header { font-weight: 600; font-size: 15px; }
+
+/* ── Toast ── */
+.custom-toast { border-radius: 10px !important; }

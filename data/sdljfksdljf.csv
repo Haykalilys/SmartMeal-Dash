@@ -1,0 +1,517 @@
+﻿DATASET MENU MAKANAN SIAP SAJI — LABEL 5 PENYAKIT KRONIS (HALAL);;;;;;;;;;;;;;;;
+Total: 500 menu  |  MyMeal Catering (39) + TKPI 2019 Halal (461)  |  Ref: PERKENI 2021 · Kemenkes · PERNEFRI · PERKI 2022 · Almatsier 2010;;;;;;;;;;;;;;;;
+IDENTITAS DATA;;;;NILAI GIZI PER SAJIAN;;;;;;;;LABEL KESESUAIAN DIET — REFERENSI PEDOMAN INDONESIA;;;;
+No;Nama Menu;Kategori;Sumber Data;"Serving
+Size";"Kalori
+(kkal)";"Karbo
+(g)";"Protein
+(g)";"Lemak
+(g)";"Gula
+(g)";"Natrium
+(mg)";"Serat
+(g)";"🩸 Diabetes
+(PERKENI 2021)";"❤️ Hipertensi
+(Kemenkes 2021)";"🫘 Gagal Ginjal
+(PERNEFRI)";"🫀 Jantung
+(Kemenkes/PERKI)";"🧠 Stroke
+(Kemenkes)"
+1;Ayam Hainam;Hewani;MyMeal Catering;75 g;102,0;;13,0;5,0;4,0;;;Aman;Aman;Aman;Aman;Aman
+2;Ayam Bakar Taliwang;Hewani;MyMeal Catering;75 g;167,0;;25,0;8,0;;;;Aman;Aman;Perlu Hati-hati;Aman;Aman
+3;Chicken Schnitzel;Hewani;MyMeal Catering;75 g;227,0;11,0;16,0;12,0;4,0;;;Aman;Aman;Aman;Aman;Aman
+4;Crispy Chicken Steak Bistik Sauce;Hewani;MyMeal Catering;75 g;203,0;4,0;16,0;13,0;5,0;;;Aman;Aman;Aman;Aman;Aman
+5;Sate Lilit;Hewani;MyMeal Catering;75 g;275,0;8,0;20,0;19,0;5,0;;;Aman;Perlu Hati-hati;Aman;Tidak Disarankan;Tidak Disarankan
+6;Gadon Ayam;Hewani;MyMeal Catering;75 g;148,0;3,0;16,0;8,0;5,0;;;Aman;Aman;Aman;Aman;Aman
+7;Chicken Steak Demiglace Sauce;Hewani;MyMeal Catering;75 g;203,0;4,0;16,0;13,0;5,0;;;Aman;Aman;Aman;Aman;Aman
+8;Ayam Bakar Limo;Hewani;MyMeal Catering;75 g;122,0;2,0;14,0;6,0;5,0;;;Aman;Aman;Aman;Aman;Aman
+9;Chicken Yakiniku;Hewani;MyMeal Catering;75 g;155,0;6,0;14,0;5,0;4,0;;;Aman;Aman;Aman;Aman;Aman
+10;Sate Ayam;Hewani;MyMeal Catering;75 g;175,0;8,0;20,0;20,0;5,0;;;Aman;Perlu Hati-hati;Aman;Tidak Disarankan;Tidak Disarankan
+11;Japanese Chicken Katsu Curry;Hewani;MyMeal Catering;75 g;305,0;29,0;21,0;11,0;5,0;;;Aman;Aman;Perlu Hati-hati;Aman;Aman
+12;Honey Bbq Grilled Chicken;Hewani;MyMeal Catering;75 g;125,0;5,0;14,0;6,0;5,0;;;Aman;Aman;Aman;Aman;Aman
+13;Kebab Oriental;Hewani;MyMeal Catering;75 g;208,0;2,0;13,0;16,0;;;;Aman;Perlu Hati-hati;Aman;Perlu Hati-hati;Perlu Hati-hati
+14;Tumis Daging Ala Jepang;Hewani;MyMeal Catering;75 g;185,0;2,0;13,0;14,0;4,0;;;Aman;Perlu Hati-hati;Aman;Perlu Hati-hati;Perlu Hati-hati
+15;Empal Gentong;Hewani;MyMeal Catering;75 g;261,0;5,0;13,0;21,0;4,0;;;Aman;Tidak Disarankan;Aman;Tidak Disarankan;Tidak Disarankan
+16;Tongseng Daging;Hewani;MyMeal Catering;75 g;187,0;2,0;13,0;11,0;4,0;;;Aman;Aman;Aman;Aman;Aman
+17;Beef Patty Steak Bbq Sauce;Hewani;MyMeal Catering;75 g;243,0;2,0;15,0;19,0;5,0;;;Aman;Perlu Hati-hati;Aman;Tidak Disarankan;Tidak Disarankan
+18;Ikan Bakar Tiga Rasa Gurame;Hewani;MyMeal Catering;75 g;88,0;5,0;15,0;1,0;;;;Aman;Aman;Aman;Aman;Aman
+19;Gerinting Ikan;Hewani;MyMeal Catering;75 g;150,0;4,0;12,0;9,0;;;;Aman;Aman;Aman;Aman;Aman
+20;Ikan Pindang Kakap;Hewani;MyMeal Catering;75 g;101,0;4,0;18,0;1,0;;;;Aman;Aman;Aman;Aman;Aman
+21;Balado Tenggiri;Hewani;MyMeal Catering;75 g;115,0;;16,0;5,0;;;;Aman;Aman;Aman;Aman;Aman
+22;Garang Asem Ikan;Hewani;MyMeal Catering;75 g;92,0;;11,0;4,0;4,0;;;Aman;Aman;Aman;Aman;Aman
+23;Tenggiri Bakar Sambal Dabu;Hewani;MyMeal Catering;75 g;93,0;2,0;17,0;2,0;4,0;;;Aman;Aman;Aman;Aman;Aman
+24;Grilled Snapper Lemon Sauce;Hewani;MyMeal Catering;75 g;113,0;;16,0;1,0;4,0;;;Aman;Aman;Aman;Aman;Aman
+25;Dorinos Katsu;Hewani;MyMeal Catering;75 g;210,0;20,0;17,0;4,0;4,0;;;Aman;Aman;Aman;Aman;Aman
+26;Dorinos Blackening Spices;Hewani;MyMeal Catering;75 g;78,0;1,0;14,0;1,0;4,0;;;Aman;Aman;Aman;Aman;Aman
+27;Kakap Panggang Ala Thai;Hewani;MyMeal Catering;75 g;96,0;3,0;17,0;1,0;4,0;;;Aman;Aman;Aman;Aman;Aman
+28;Grilled Shrimp Lemon;Hewani;MyMeal Catering;75 g;74,0;1,0;14,0;1,0;4,0;;;Aman;Aman;Aman;Aman;Aman
+29;Tofu Bbq;Nabati;MyMeal Catering;50 g;53,0;4,0;4,0;3,0;;;;Aman;Aman;Aman;Aman;Aman
+30;Perkedel Tahu;Nabati;MyMeal Catering;50 g;124,0;8,0;7,0;8,0;;;;Aman;Aman;Aman;Aman;Aman
+31;Pepes Tahu;Nabati;MyMeal Catering;50 g;43,0;1,0;5,0;2,0;;;;Aman;Aman;Aman;Aman;Aman
+32;Tempe Masak Kecap;Nabati;MyMeal Catering;50 g;121,0;7,0;10,0;4,0;4,0;;;Aman;Aman;Aman;Aman;Aman
+33;Tofu Steak;Nabati;MyMeal Catering;50 g;39,0;1,0;4,0;2,0;4,0;;;Aman;Aman;Aman;Aman;Aman
+34;Sambal Goreng Tempe;Nabati;MyMeal Catering;50 g;115,0;6,0;9,0;5,0;4,0;;;Aman;Aman;Aman;Aman;Aman
+35;Schotel Tahu Daging Cincang;Nabati;MyMeal Catering;50 g;125,0;5,0;8,0;9,0;4,0;;;Aman;Aman;Aman;Aman;Aman
+36;Orek Tempe;Nabati;MyMeal Catering;50 g;122,0;7,0;10,0;4,0;4,0;;;Aman;Aman;Aman;Aman;Aman
+37;Tahu Bacem;Nabati;MyMeal Catering;50 g;71,0;9,0;4,0;2,0;5,0;;;Aman;Aman;Aman;Aman;Aman
+38;Brenebon Soup;Sup;MyMeal Catering;250 g;;50,0;39,0;19,0;7,0;;;Perlu Hati-hati;Perlu Hati-hati;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+39;Albondigas Soup;Sup;MyMeal Catering;250 g;;51,0;26,0;20,0;20,0;;;Tidak Disarankan;Perlu Hati-hati;Perlu Hati-hati;Tidak Disarankan;Tidak Disarankan
+40;Rendang Sapi;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;3.80 g;193,0;7,8;22,6;7,9;0,0;0;0,0;Aman;Aman;Perlu Hati-hati;Aman;Aman
+41;Supermi Extra Mie Goreng Rasa Ayam Pangsit;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;10 g;510,0;70,0;10,0;21,0;0,0;1130;0,0;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+42;Keripik Tempe Abadi Telur;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2.90 g;529,0;40,2;20,8;31,7;0,0;0;3,0;Tidak Disarankan;Tidak Disarankan;Perlu Hati-hati;Tidak Disarankan;Tidak Disarankan
+43;Fitmee Rasa Soto;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2 g;60,0;10,0;0,0;2,0;2,0;430;2,0;Aman;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati;Aman
+44;Mom Miyuki Go Roa Keripik Pisang Goroho (Roa Pedas);TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;180,0;24,0;1,0;8,0;14,0;50;0,0;Tidak Disarankan;Aman;Aman;Aman;Tidak Disarankan
+45;Roti Mr.Bread Sobek Keju;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;5 g;200,0;33,0;5,0;6,0;0,0;250;0,0;Aman;Aman;Aman;Aman;Aman
+46;Roti Putih / Roti Tawar;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.80 g;248,0;50,0;8,0;1,2;0,0;530;9,1;Aman;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati
+47;Soto Bandung;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.80 g;42,0;2,8;3,9;1,7;0,0;0;0,4;Aman;Aman;Aman;Aman;Aman
+48;Prosana Proffle Biskuit Waffle Tinggi Protein;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0 g;20,0;12,0;5,0;2,0;2,0;65;0,0;Aman;Aman;Aman;Aman;Aman
+49;Oncom Kacang Tanah Pepes;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;4.80 g;132,0;13,7;11,7;3,8;0,0;0;3,1;Aman;Aman;Aman;Aman;Aman
+50;Mr. Bread Roti Tawar Gandum;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2.50 g;199,0;36,0;7,0;3,0;2,0;487;2,5;Aman;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati
+51;Pop Mie Rasa Kari Ayam;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;44 g;350,0;45,0;7,0;16,0;4,0;0;44,0;Aman;Perlu Hati-hati;Aman;Perlu Hati-hati;Perlu Hati-hati
+52;Soto Pekalongan;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.30 g;94,0;5,1;3,0;6,8;0,0;0;0,3;Aman;Aman;Aman;Aman;Aman
+53;Chitato Keripik Kentang Rasa Sapi Panggang;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2 g;110,0;11,0;2,0;6,0;0,0;115;0,0;Aman;Aman;Aman;Aman;Aman
+54;Melinjo Emping Tebal Goreng Manis;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2.30 g;439,0;65,7;10,0;16,4;0,0;0;0,0;Perlu Hati-hati;Perlu Hati-hati;Aman;Perlu Hati-hati;Perlu Hati-hati
+55;Oishi Rasa Udang Pedas;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.50 g;12,5;8,0;1,0;1,5;1,0;95;0,5;Aman;Aman;Aman;Aman;Aman
+56;Ikan Papuyu Bakar;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;3 g;152,0;6,7;17,6;6,1;0,0;320;0,0;Aman;Aman;Aman;Aman;Aman
+57;Soto Banjar;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.70 g;110,0;3,2;2,9;9,5;0,0;36;0,0;Aman;Aman;Aman;Aman;Aman
+58;Dodol Banjarmasin;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.50 g;368,0;70,0;2,6;8,6;0,0;48;0,5;Perlu Hati-hati;Aman;Aman;Aman;Aman
+59;Gulai Kambing;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.80 g;126,0;6,2;4,2;9,4;0,0;302;0,0;Aman;Aman;Aman;Aman;Aman
+60;Mie Sedap Instan Kari Spesial;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;3 g;130,0;47,0;8,0;14,0;3,0;1060;3,0;Aman;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+61;Pempek Belida;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.40 g;156,0;31,6;4,2;1,4;0,0;0;0,2;Aman;Aman;Aman;Aman;Aman
+62;Sop Saudara;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.50 g;89,0;3,9;7,2;5,0;0,0;274;0,0;Aman;Aman;Aman;Aman;Aman
+63;Fitmee Mie Goreng Korea;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;3 g;150,0;29,0;1,0;4,0;6,0;400;3,0;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati
+64;Super Bubur Dengan Kuah Kari;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;3 g;35,0;36,0;3,0;3,5;1,0;720;0,0;Aman;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+65;Kue Sus;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.90 g;221,0;24,8;7,5;10,2;0,0;0;0,0;Aman;Aman;Aman;Aman;Aman
+66;Ayam Goreng Kalasan, Paha;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2.90 g;275,0;1,3;37,4;12,2;0,0;176;0,0;Aman;Aman;Tidak Disarankan;Aman;Aman
+67;Keripik Kemplang Goreng;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;3.40 g;504,0;57,1;5,6;28,1;0,0;0;0,3;Tidak Disarankan;Tidak Disarankan;Aman;Tidak Disarankan;Tidak Disarankan
+68;Pempek Kapal Selam;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.60 g;152,0;28,2;4,5;2,3;0,0;628;0,0;Aman;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Perlu Hati-hati
+69;Model;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.30 g;79,0;8,6;2,2;4,0;0,0;147;0,0;Aman;Aman;Aman;Aman;Aman
+70;Ayam Goreng Pasundan, Paha;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2.50 g;245,0;0,3;33,1;11,4;0,0;0;0,0;Aman;Aman;Tidak Disarankan;Aman;Aman
+71;Lontong;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.20 g;144,0;31,8;2,8;0,2;0,1;0;1,2;Aman;Aman;Aman;Aman;Aman
+72;Mcdonald Mcnugget;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;270,0;16,0;15,0;16,0;0,0;0;1,0;Aman;Perlu Hati-hati;Aman;Perlu Hati-hati;Perlu Hati-hati
+73;Indomie Ayam Geprek;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;3 g;410,0;49,0;9,0;20,0;6,0;0;3,0;Perlu Hati-hati;Perlu Hati-hati;Aman;Tidak Disarankan;Tidak Disarankan
+74;Quiznos Black Angus Steakhouse;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;4 g;780,0;88,0;47,0;27,0;19,0;0;4,0;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+75;Soto Kudus;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.70 g;38,0;1,8;3,6;2,3;0,0;0;0,2;Aman;Aman;Aman;Aman;Aman
+76;Indomie Goreng Jumbo;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;31 g;560,0;80,0;21,0;13,0;13,0;0;31,0;Tidak Disarankan;Aman;Perlu Hati-hati;Tidak Disarankan;Tidak Disarankan
+77;Sosis Kanzler German Bratwurst;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0 g;150,0;0,0;0,0;12,0;0,0;435;0,0;Aman;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati
+78;Nasi Tim;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.20 g;120,0;26,0;3,4;0,4;0,0;0;0,5;Aman;Aman;Aman;Aman;Aman
+79;Keripik Bayam;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.90 g;586,0;50,2;4,9;40,6;0,0;0;0,5;Tidak Disarankan;Tidak Disarankan;Aman;Tidak Disarankan;Tidak Disarankan
+80;Ayam Bacem;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;13.70 g;147,0;8,3;13,7;6,7;0,0;0;0,0;Aman;Aman;Aman;Aman;Aman
+81;Parede Baleh;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.50 g;87,0;5,5;10,5;2,5;0,0;416;0,0;Aman;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati;Aman
+82;Keripik Qtela Singkong;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0 g;100,0;14,0;0,0;5,0;1,0;0;0,0;Aman;Aman;Aman;Aman;Aman
+83;Ikan Gete Goreng;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;12.60 g;267,0;0,2;23,1;19,4;0,0;590;0,0;Aman;Perlu Hati-hati;Perlu Hati-hati;Tidak Disarankan;Tidak Disarankan
+84;Indomie Goreng;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2 g;380,0;54,0;8,0;14,0;8,0;0;2,0;Perlu Hati-hati;Perlu Hati-hati;Aman;Perlu Hati-hati;Perlu Hati-hati
+85;Regal Biskuit Marie;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;70,0;12,0;1,0;2,0;0,0;45;0,0;Aman;Aman;Aman;Aman;Aman
+86;Melinjo Emping Tipis Goreng;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.50 g;485,0;59,1;11,5;24,5;0,0;0;0,0;Perlu Hati-hati;Tidak Disarankan;Aman;Tidak Disarankan;Tidak Disarankan
+87;Soto Padang;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2 g;127,0;11,0;5,9;6,6;0,0;0;0,7;Aman;Aman;Aman;Aman;Aman
+88;Ikan Mujahir / Mujair Goreng;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2.20 g;416,0;0,0;46,9;23,9;0,0;54;0,0;Perlu Hati-hati;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+89;Ketupat Kandangan;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.70 g;109,0;13,4;2,2;5,2;0,0;0;0,0;Aman;Aman;Aman;Aman;Aman
+90;Mi Abc Cup Soto Ayam;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;4 g;280,0;34,0;7,0;13,0;2,0;0;4,0;Aman;Aman;Aman;Aman;Aman
+91;Kalio Ayam;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.40 g;203,0;4,4;16,0;13,5;0,0;534;0,0;Aman;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati
+92;Ayam, Ampela, Goreng;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.80 g;270,0;9,9;32,3;11,2;0,0;980;0,0;Aman;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+93;Pempek Telur;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.90 g;156,0;28,3;4,7;2,7;0,0;448;0,0;Aman;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati
+94;Abc Selera Pedas Hot Gulai Chicken;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;21 g;270,0;34,0;7,0;12,0;1,0;0;21,0;Aman;Aman;Aman;Aman;Aman
+95;Indomie Kari Ayam;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2 g;320,0;46,0;7,0;12,0;4,0;0;2,0;Aman;Aman;Aman;Aman;Aman
+96;Sariroti Roti Tawar Gandum;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;6 g;190,0;32,0;6,0;3,5;2,0;290;6,0;Aman;Aman;Aman;Aman;Aman
+97;Biskuit Wrp Everyday Chocolate Chip;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2 g;100,0;11,0;1,0;5,0;0,0;0;2,0;Aman;Aman;Aman;Aman;Aman
+98;Tumis Bandeng;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.90 g;189,0;0,6;11,3;15,7;0,0;314;0,0;Aman;Perlu Hati-hati;Aman;Perlu Hati-hati;Perlu Hati-hati
+99;Bakso Ikan;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;11.27 g;107,0;11,7;11,3;1,2;0,0;255;0,0;Aman;Aman;Aman;Aman;Aman
+100;Tumis Bayam Bersantan;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.60 g;48,0;2,6;1,4;4,2;0,0;0;0,5;Aman;Aman;Aman;Aman;Aman
+101;Indomie Mi Goreng Aceh;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;6 g;170,0;55,0;9,0;19,0;6,0;790;6,0;Perlu Hati-hati;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+102;French Fries 2000 Dengan Saos Sambal Colek;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0 g;45,0;8,0;0,0;1,5;0,0;125;0,0;Aman;Aman;Aman;Aman;Aman
+103;Sonice Chicken Nugget;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;16 g;250,0;14,0;16,0;14,0;0,0;0;0,0;Aman;Perlu Hati-hati;Aman;Perlu Hati-hati;Perlu Hati-hati
+104;Mie Sedaap Kari Spesial;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;3 g;340,0;48,0;8,0;13,0;2,0;0;3,0;Aman;Aman;Aman;Aman;Aman
+105;Keripik Tempe Abadi Besar;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2.80 g;556,0;39,8;15,8;37,1;0,0;0;3,5;Tidak Disarankan;Tidak Disarankan;Aman;Tidak Disarankan;Tidak Disarankan
+106;Apem, Kue;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.50 g;148,0;33,9;2,0;0,5;0,0;0;0,0;Aman;Aman;Aman;Aman;Aman
+107;Ayam Brand Tuna Dalam Air;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;13 g;50,0;0,0;13,0;0,0;0,0;0;0,0;Aman;Aman;Aman;Aman;Aman
+108;Bumbu Nasi Goreng Royco;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0 g;10,0;2,0;0,0;0,0;0,0;520;0,0;Aman;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati
+109;Indomie Mi Rendang;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;3 g;420,0;59,0;9,0;16,0;9,0;0;3,0;Perlu Hati-hati;Perlu Hati-hati;Aman;Perlu Hati-hati;Perlu Hati-hati
+110;Pempek Adaan;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.70 g;162,0;27,8;4,9;3,0;0,0;488;0,0;Aman;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati
+111;Ikan Hiu Kering;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;6.80 g;298,0;20,2;46,3;3,6;0,0;957;0,0;Aman;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+112;Cumi-Cumi Goreng;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;3.10 g;265,0;0,0;40,6;10,1;0,0;86;0,0;Aman;Aman;Tidak Disarankan;Aman;Aman
+113;Ketan, Ketupat;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.90 g;212,0;38,6;4,0;4,6;0,0;0;0,2;Aman;Aman;Aman;Aman;Aman
+114;Gulai Keumamah;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.30 g;110,0;3,2;5,9;8,2;0,0;335;0,0;Aman;Aman;Aman;Aman;Aman
+115;Chicken Nugget;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;15.58 g;297,0;16,3;15,6;18,8;0,0;574;0,0;Aman;Perlu Hati-hati;Perlu Hati-hati;Tidak Disarankan;Tidak Disarankan
+116;Tahu Bacem;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.90 g;24,0;1,1;1,9;1,5;0,0;34;0,0;Aman;Aman;Aman;Aman;Aman
+117;Roma : Biskuit Kelapa;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2 g;130,0;19,0;2,0;5,0;6,0;90;0,0;Perlu Hati-hati;Aman;Aman;Aman;Perlu Hati-hati
+118;Supermi Rasa Steak Ayam;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;4 g;140,0;54,0;7,0;15,0;6,0;590;4,0;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati
+119;Mi Abc Cup Mi Ayam Jamur;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;6 g;390,0;45,0;7,0;20,0;8,0;0;6,0;Perlu Hati-hati;Perlu Hati-hati;Aman;Tidak Disarankan;Tidak Disarankan
+120;Teri Belado;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;10.90 g;365,0;17,5;23,7;22,3;0,0;0;0,0;Aman;Tidak Disarankan;Perlu Hati-hati;Tidak Disarankan;Tidak Disarankan
+121;Dodol Galamai;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.20 g;348,0;76,1;0,4;3,8;0,0;38;0,5;Tidak Disarankan;Aman;Aman;Aman;Aman
+122;Kacang Garuda Roste Kacang Panggang;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;5 g;130,0;16,0;5,0;5,0;0,0;115;0,0;Aman;Aman;Aman;Aman;Aman
+123;Keripik Tempe;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2.30 g;581,0;41,7;12,1;40,6;0,0;0;2,2;Tidak Disarankan;Tidak Disarankan;Aman;Tidak Disarankan;Tidak Disarankan
+124;Gulai Pliek;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2.70 g;176,0;3,2;7,3;14,9;0,0;257;0,0;Aman;Perlu Hati-hati;Aman;Perlu Hati-hati;Perlu Hati-hati
+125;Chitato Keripik Kentang Rasa Original;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;100,0;12,0;1,0;5,0;0,0;60;0,0;Aman;Aman;Aman;Aman;Aman
+126;Kue Lumpur;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.10 g;291,0;44,1;3,6;11,1;0,0;0;0,0;Aman;Aman;Aman;Aman;Aman
+127;Ikan Salmon;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.33 g;179,0;0,0;19,9;10,4;0,0;47;0,0;Aman;Aman;Aman;Aman;Aman
+128;Indomie Soto Padang;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;6 g;330,0;44,0;8,0;14,0;0,0;0;6,0;Aman;Perlu Hati-hati;Aman;Perlu Hati-hati;Perlu Hati-hati
+129;Mie Sedaap Cup Mi Kuah Soto;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;7 g;370,0;48,0;8,0;16,0;2,0;1070;7,0;Aman;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+130;King'S Fisher Sarden Goreng Balado;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;8 g;120,0;4,0;8,0;8,0;0,0;0;0,0;Aman;Aman;Aman;Aman;Aman
+131;Indomie Rasa Ayam Special;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2 g;90,0;44,0;7,0;10,0;3,0;1180;2,0;Aman;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+132;Nasi Gurih;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.30 g;190,0;26,0;4,7;7,5;0,0;296;0,7;Aman;Aman;Aman;Aman;Aman
+133;Chikiniku;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.60 g;143,0;22,8;9,8;1,4;0,0;531;0,4;Aman;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati
+134;Indomie Mi Goreng;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2 g;130,0;54,0;8,0;14,0;8,0;1070;2,0;Perlu Hati-hati;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+135;Emping (Keripik Melinjo);TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;28 g;345,0;71,5;12,0;1,5;0,0;0;0,0;Perlu Hati-hati;Aman;Aman;Aman;Aman
+136;Qtela Tempe Original;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;4 g;70,0;8,0;4,0;7,0;0,0;125;0,0;Aman;Aman;Aman;Aman;Aman
+137;Sambal Pecel;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;9 g;220,0;23,0;9,0;10,0;0,0;0;0,0;Aman;Aman;Aman;Aman;Aman
+138;Ayam Goreng Church Texas, Dada;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.50 g;338,0;0,4;35,2;20,6;0,0;800;0,0;Aman;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+139;Tahu Bakso;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2.40 g;231,0;21,4;11,8;12,2;1,2;378;2,4;Aman;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati;Aman
+140;Piattos Sambal Terasi Flavor;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2 g;45,0;13,0;1,0;5,0;1,0;140;2,0;Aman;Aman;Aman;Aman;Aman
+141;Dodol Manado;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.20 g;373,0;51,9;4,3;16,5;0,0;35;0,4;Aman;Perlu Hati-hati;Aman;Perlu Hati-hati;Perlu Hati-hati
+142;Tahu Goreng;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2 g;115,0;2,5;9,7;8,5;0,0;7;0,1;Aman;Aman;Aman;Aman;Aman
+143;Melinjo Emping Tebal Goreng Asin;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.60 g;431,0;63,0;11,1;16,2;0,0;0;0,0;Perlu Hati-hati;Perlu Hati-hati;Aman;Perlu Hati-hati;Perlu Hati-hati
+144;Dodol Kedongdong;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.40 g;331,0;63,8;1,9;7,6;0,0;0;1,0;Perlu Hati-hati;Aman;Aman;Aman;Aman
+145;Keripik Tempe Abadi Murni;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2.70 g;542,0;11,6;40,3;42,4;0,0;0;2,2;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+146;Soto Betawi;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.30 g;135,0;11,5;2,5;8,8;0,0;0;0,5;Aman;Aman;Aman;Aman;Aman
+147;Nasi Goreng;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.40 g;500,0;40,2;7,0;34,4;0,0;18;0,4;Perlu Hati-hati;Tidak Disarankan;Aman;Tidak Disarankan;Tidak Disarankan
+148;Piattos Sambal Geprek Flavor;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2 g;45,0;13,0;1,0;5,0;1,0;100;2,0;Aman;Aman;Aman;Aman;Aman
+149;Ayam, Usus, Goreng;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;10.10 g;473,0;13,9;45,2;26,3;0,0;0;0,0;Perlu Hati-hati;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+150;Omelet Mie Telur;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;14.30 g;500,7;54,5;14,3;24,3;0,0;1132;0,0;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+151;Supermi Ayam Bawang;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;4 g;130,0;46,0;7,0;15,0;2,0;1030;4,0;Aman;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+152;Khong Guan Malkist Abon;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2 g;80,0;13,0;2,0;3,0;3,0;0;0,0;Aman;Aman;Aman;Aman;Aman
+153;Suki Rasa Ayam Kecap;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2 g;100,0;13,0;2,0;4,0;1,0;240;0,0;Aman;Aman;Aman;Aman;Aman
+154;King'S Fisher Sarden Sambal Bangkok;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;8 g;70,0;6,0;8,0;2,0;0,0;0;0,0;Aman;Aman;Aman;Aman;Aman
+155;Mie Aceh Rebus;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.10 g;113,0;18,1;3,0;3,2;0,0;191;0,0;Aman;Aman;Aman;Aman;Aman
+156;Sapi, Daging, Sosis (Worst);TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;3.30 g;448,0;2,3;14,5;42,3;0,0;765;0,0;Perlu Hati-hati;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+157;Rujak Lontong;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;11.98 g;243,0;24,7;12,0;12,3;0,0;278;0,0;Aman;Aman;Aman;Aman;Aman
+158;Biskuit Meiji Hello Panda;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;230,0;30,0;3,0;10,0;12,0;0;1,0;Tidak Disarankan;Aman;Aman;Aman;Tidak Disarankan
+159;Keripik Singkong Bumbu;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2.30 g;481,0;73,6;2,2;19,7;0,0;0;1,6;Perlu Hati-hati;Perlu Hati-hati;Aman;Tidak Disarankan;Tidak Disarankan
+160;Mr. Bread Roti Tawar;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2.50 g;198,0;36,0;7,0;3,0;2,5;269;2,5;Aman;Aman;Aman;Aman;Aman
+161;Pop Mie Rasa Soto Ayam Dengan Nasi;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;3 g;250,0;48,0;7,0;15,0;5,0;1320;3,0;Aman;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+162;Ikan Bandeng Presto;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;6 g;296,0;11,3;17,1;20,3;0,0;0;0,0;Aman;Tidak Disarankan;Aman;Tidak Disarankan;Tidak Disarankan
+163;Cemcem Pilus Rasa Keju Panggang;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;100,0;13,0;1,0;5,0;0,0;270;0,0;Aman;Aman;Aman;Aman;Aman
+164;Dodol Bali;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.80 g;298,0;65,9;3,7;2,1;0,0;0;0,4;Perlu Hati-hati;Aman;Aman;Aman;Aman
+165;Sedaap Tasty Bakmi Ayam Geprek Matah;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;6 g;190,0;81,0;14,0;21,0;2,0;870;6,0;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+166;Sarimi Isi 2 Ayam Bawang;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;3 g;510,0;70,0;13,0;20,0;3,0;0;3,0;Tidak Disarankan;Perlu Hati-hati;Aman;Tidak Disarankan;Tidak Disarankan
+167;Sup Krim Ayam Royco;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2 g;50,0;0,0;2,0;1,0;0,0;710;0,0;Aman;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+168;Gery Saluut Malkist Double Abon;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;90,0;15,0;1,0;2,5;3,0;930;0,0;Aman;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+169;Sariroti Sandwich Pandan Sarikaya;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;110,0;19,0;2,0;2,5;4,0;180;1,0;Aman;Aman;Aman;Aman;Aman
+170;Keripik Gadung;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2.80 g;446,0;76,0;2,8;14,5;0,0;0;1,7;Tidak Disarankan;Perlu Hati-hati;Aman;Perlu Hati-hati;Perlu Hati-hati
+171;Nasi Gemuk;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.60 g;192,0;24,4;3,8;8,8;0,0;355;0,7;Aman;Aman;Aman;Aman;Aman
+172;Kue Kelepon;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.20 g;215,0;41,8;3,7;3,7;0,0;0;1,0;Aman;Aman;Aman;Aman;Aman
+173;Ayam Brand Chilli Tuna;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;8 g;100,0;3,0;8,0;6,0;2,0;0;0,0;Aman;Aman;Aman;Aman;Aman
+174;Gulai Asam Keueung;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.70 g;52,0;1,8;10,0;0,5;0,0;332;0,0;Aman;Aman;Aman;Aman;Aman
+175;Sapi, Hati, Sosis (Leverworst);TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2.40 g;274,0;3,0;16,0;22,0;0,0;654;2,3;Aman;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+176;Ikan Katombo Asin;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;15.50 g;162,0;0,3;31,7;2,8;0,0;4393;0,0;Aman;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+177;Tahu Telur;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.10 g;328,0;24,6;12,6;19,9;0,0;755;0,4;Aman;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+178;Indomie Rasa Soto Lamongan;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;6 g;130,0;48,0;10,0;14,0;4,0;1030;6,0;Aman;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+179;Sariroti Sandwich Krim Keju;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;130,0;17,0;3,0;6,0;3,0;260;1,0;Aman;Aman;Aman;Aman;Aman
+180;Biskuit;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.40 g;458,0;75,1;6,9;14,4;0,0;241;2,1;Tidak Disarankan;Perlu Hati-hati;Aman;Perlu Hati-hati;Perlu Hati-hati
+181;Belfoods Chicken Nugget Crunch;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;15 g;290,0;15,0;15,0;19,0;0,0;460;0,0;Aman;Perlu Hati-hati;Perlu Hati-hati;Tidak Disarankan;Tidak Disarankan
+182;Tumis Keumamah;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;4.30 g;300,0;15,5;14,5;20,0;0,0;0;4,5;Aman;Perlu Hati-hati;Aman;Tidak Disarankan;Tidak Disarankan
+183;Getuk Goreng;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.50 g;360,0;74,3;1,3;6,4;0,0;0;0,8;Perlu Hati-hati;Aman;Aman;Aman;Aman
+184;Super Bubur Rasa Ayam;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;3 g;170,0;32,0;3,0;3,0;0,0;840;0,0;Aman;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+185;Ayam Goreng Sukabumi, Dada;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;3.40 g;244,0;1,0;36,7;9,2;0,0;0;0,0;Aman;Aman;Tidak Disarankan;Aman;Aman
+186;Mie Sedaap Cup Mi Kuah Bakso;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;8 g;350,0;45,0;8,0;15,0;0,0;1070;0,0;Aman;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+187;Nugget Ayam Akumo;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;13 g;340,0;30,0;13,0;19,0;0,0;610;0,0;Aman;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+188;Bakpia, Kue;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.60 g;272,0;44,1;8,7;6,7;0,0;0;0,9;Aman;Aman;Aman;Aman;Aman
+189;Bakso;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;12.41 g;202,0;7,6;12,4;13,2;0,0;478;0,0;Aman;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati
+190;Gurame Asem Manis;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2.40 g;192,0;12,7;12,7;10,1;0,0;0;0,0;Aman;Aman;Aman;Aman;Aman
+191;Biskuit Serena Egg Rolls Chocolate;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;80,0;8,0;1,0;4,5;4,0;0;1,0;Aman;Aman;Aman;Aman;Aman
+192;Kerupuk Cumi Goreng;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;3.80 g;444,0;71,3;6,9;14,6;0,0;837;5,0;Perlu Hati-hati;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+193;Ayam Goreng Church Texas, Paha;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.30 g;287,0;1,7;31,0;15,7;0,0;723;0,0;Aman;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+194;Kerupuk Mie Kuning Goreng;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.30 g;476,0;71,3;0,1;21,1;0,0;0;4,2;Perlu Hati-hati;Tidak Disarankan;Aman;Tidak Disarankan;Tidak Disarankan
+195;Keripik Tempe Abadi Sedang;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;3.10 g;510,0;52,4;12,3;27,9;0,0;0;3,6;Tidak Disarankan;Tidak Disarankan;Aman;Tidak Disarankan;Tidak Disarankan
+196;Mie Lemonilo Kari Ayam;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2 g;270,0;48,0;8,0;5,0;1,0;1036;2,0;Aman;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+197;Biskuit Choco Mania;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;100,0;14,0;1,0;4,5;7,0;0;0,0;Perlu Hati-hati;Aman;Aman;Aman;Perlu Hati-hati
+198;Kelio Telur;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.40 g;193,0;9,7;10,6;12,4;0,0;540;0,0;Aman;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati
+199;Kerupuk Kemplang Panggang;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;3 g;356,0;76,9;9,7;1,1;0,0;0;1,0;Tidak Disarankan;Aman;Aman;Aman;Aman
+200;Kue Kelapa;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.50 g;591,0;47,5;5,6;42,1;0,0;33;0,0;Tidak Disarankan;Tidak Disarankan;Aman;Tidak Disarankan;Tidak Disarankan
+201;Keripik Tempe Abadi Prima;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2.60 g;540,0;42,0;16,7;33,9;0,0;0;2,2;Tidak Disarankan;Tidak Disarankan;Aman;Tidak Disarankan;Tidak Disarankan
+202;Tempe Kedelai Murni Goreng;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.80 g;350,0;10,4;24,5;26,6;0,0;22;4,2;Aman;Tidak Disarankan;Perlu Hati-hati;Tidak Disarankan;Tidak Disarankan
+203;Pop Mie Mie Goreng Pedas;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;6 g;370,0;49,0;6,0;17,0;4,0;0;6,0;Aman;Perlu Hati-hati;Aman;Perlu Hati-hati;Perlu Hati-hati
+204;Sarimi Gelas Rasa Kari Ayam;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2 g;70,0;16,0;8,0;8,0;1,0;1110;2,0;Aman;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+205;Tahubaxo Rebus;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;11 g;109,0;16,0;11,0;0,0;0,0;504;0,0;Aman;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati
+206;Nasi Coklat;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2.30 g;112,0;23,5;2,3;0,8;0,0;0;0,0;Aman;Aman;Aman;Aman;Aman
+207;Pop Mie Goreng Pedas Gledek;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;6 g;370,0;45,0;6,0;18,0;0,0;930;0,0;Aman;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+208;Super Bihun Goreng;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;4 g;250,0;46,0;4,0;5,0;3,0;0;4,0;Aman;Aman;Aman;Aman;Aman
+209;Sapi, Daging, Kornet;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;6 g;289,0;0,0;16,0;25,0;0,0;794;0,0;Aman;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+210;Tempe Pasar;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.90 g;150,0;9,1;14,0;7,7;0,0;7;1,4;Aman;Aman;Aman;Aman;Aman
+211;Mie Sedaap Instant Rasa Soto 75 G;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2 g;340,0;46,0;8,0;13,0;3,0;1030;2,0;Aman;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+212;Mom'S Recipe Silky Pudding Rasa Biskuit (155 G);TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;7 g;440,0;75,0;7,0;13,0;51,0;320;0,0;Tidak Disarankan;Aman;Aman;Perlu Hati-hati;Tidak Disarankan
+213;Ikan Mujahir / Mujair Pepes;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;121,0;0,8;21,7;2,8;0,0;58;0,0;Aman;Aman;Perlu Hati-hati;Aman;Aman
+214;Mie Sedap Instan Goreng Kriuk;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;8 g;160,0;57,0;9,0;18,0;6,0;1170;8,0;Perlu Hati-hati;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+215;Ayam Goreng Church Texas, Sayap;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.30 g;295,0;1,5;34,0;16,0;0,0;771;0,0;Aman;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+216;Soto Pemalang;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.70 g;75,0;3,5;3,6;5,2;0,0;0;0,0;Aman;Aman;Aman;Aman;Aman
+217;Sonice Bakso Kuah Sapi;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;8 g;160,0;20,0;8,0;5,0;0,0;0;0,0;Aman;Aman;Aman;Aman;Aman
+218;Kerupuk Udang Goreng;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.90 g;477,0;68,5;4,7;20,5;0,0;449;5,0;Perlu Hati-hati;Tidak Disarankan;Perlu Hati-hati;Tidak Disarankan;Tidak Disarankan
+219;Biskuit Serena Broniz;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;100,0;13,0;2,0;5,0;7,0;0;1,0;Perlu Hati-hati;Aman;Aman;Aman;Perlu Hati-hati
+220;Roti Sobek Cokelat Keju Sari Roti;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;6 g;350,0;51,0;9,0;12,0;16,0;500;6,0;Tidak Disarankan;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati;Tidak Disarankan
+221;Nasi Merah;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.30 g;149,0;32,5;2,8;0,4;0,0;5;0,3;Aman;Aman;Aman;Aman;Aman
+222;Sarimi Gelas Rasa Soto Ayam;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2 g;60,0;16,0;3,0;7,0;2,0;940;2,0;Aman;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+223;Sariroti Sandwich Coklat;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2 g;150,0;21,0;3,0;6,0;4,0;125;2,0;Aman;Aman;Aman;Aman;Aman
+224;Sate Pusut;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2.80 g;274,0;13,6;12,9;18,6;0,0;609;0,0;Aman;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+225;Sop Kambing;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;34,0;1,1;5,5;0,8;0,0;348;0,0;Aman;Aman;Aman;Aman;Aman
+226;Indomie Rasa Ayam Bawang;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2 g;100,0;43,0;7,0;11,0;3,0;1330;2,0;Aman;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+227;Gulai Ikan;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2 g;106,0;2,5;16,5;3,3;0,0;743;0,0;Aman;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+228;Bubur Tinotuan (Manado);TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;156,0;15,6;2,3;0,2;0,0;486;8,2;Aman;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati
+229;Ayam Goreng Sukabumi, Paha;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;3.60 g;283,0;0,5;35,7;14,3;0,0;0;0,0;Aman;Perlu Hati-hati;Tidak Disarankan;Perlu Hati-hati;Perlu Hati-hati
+230;Biskuit Lotte Choco Pie;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;120,0;19,0;1,0;4,5;10,0;0;0,0;Perlu Hati-hati;Aman;Aman;Aman;Perlu Hati-hati
+231;Sop Daging Sapi;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.90 g;49,0;5,3;5,8;0,5;0,0;391;0,0;Aman;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati;Aman
+232;Dendeng Mujahir Goreng;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;13.10 g;598,0;9,2;74,3;26,9;0,0;0;0,0;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+233;Ayam Goreng Pasundan, Dada;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2.30 g;246,0;0,7;37,9;9,0;0,0;0;0,0;Aman;Aman;Tidak Disarankan;Aman;Aman
+234;Keripik Oncom;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2.20 g;598,0;42,6;8,3;43,8;0,0;0;3,3;Tidak Disarankan;Tidak Disarankan;Aman;Tidak Disarankan;Tidak Disarankan
+235;Mi Sedaap Cup Mi Goreng;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;7 g;390,0;52,0;6,0;18,0;5,0;0;7,0;Aman;Perlu Hati-hati;Aman;Perlu Hati-hati;Perlu Hati-hati
+236;Mr. Bread Roti Manis Pandan Coklat Srikaya;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;7 g;330,0;50,0;7,0;11,0;12,0;330;0,0;Tidak Disarankan;Aman;Aman;Aman;Tidak Disarankan
+237;Sariroti Roti Tawar Kupas;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;110,0;19,0;3,0;2,0;1,0;170;1,0;Aman;Aman;Aman;Aman;Aman
+238;Indomie Goreng Rasa Rendang;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;3 g;150,0;59,0;9,0;16,0;9,0;1060;3,0;Perlu Hati-hati;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+239;Cumi-Cumi;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.90 g;75,0;0,1;16,1;0,7;0,0;37;0,0;Aman;Aman;Aman;Aman;Aman
+240;Kue Jahe;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.30 g;425,0;84,6;1,6;8,8;0,0;0;1,2;Tidak Disarankan;Aman;Aman;Perlu Hati-hati;Aman
+241;Nasi / Nasi Putih;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.20 g;180,0;39,8;3,0;0,3;0,0;1;0,2;Aman;Aman;Aman;Aman;Aman
+242;Mr. Bread Roti Tawar Choco Chips;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2 g;227,0;38,5;7,0;5,0;8,0;286;2,0;Perlu Hati-hati;Aman;Aman;Aman;Perlu Hati-hati
+243;Sariroti Roti Tawar;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;200,0;37,0;7,0;3,0;2,0;280;1,0;Aman;Aman;Aman;Aman;Aman
+244;Champ Combination Chicken Nugget;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;12 g;90,0;8,0;12,0;20,0;0,0;720;0,0;Aman;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+245;Soto Madura;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.90 g;60,0;1,3;3,5;4,5;0,0;0;0,0;Aman;Aman;Aman;Aman;Aman
+246;Sariroti Roti Sobek Coklat;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2 g;370,0;56,0;7,0;13,0;17,0;250;2,0;Tidak Disarankan;Aman;Aman;Aman;Tidak Disarankan
+247;Sariroti Roti Tawar Double Soft;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;3 g;140,0;23,0;4,0;3,0;1,0;105;3,0;Aman;Aman;Aman;Aman;Aman
+248;Mr. Bread Roti Tawar Kupas;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.50 g;119,0;21,5;4,5;2,0;1,0;209;1,5;Aman;Aman;Aman;Aman;Aman
+249;Nasi Rames;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.60 g;155,0;19,1;10,3;4,2;0,0;265;0,0;Aman;Aman;Aman;Aman;Aman
+250;Mie Gaga Goreng Lada Hitam;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;9 g;390,0;53,0;9,0;16,0;0,0;1150;0,0;Aman;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+251;Sop Buntut;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.60 g;71,0;2,2;7,5;3,6;0,0;490;0,0;Aman;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati
+252;Taoge Seduh;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.30 g;28,0;4,0;3,0;0,8;0,0;18;1,0;Aman;Aman;Aman;Aman;Aman
+253;Es Krim Wall'S Double Dutch;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;150,0;18,0;3,0;7,0;9,0;0;1,0;Perlu Hati-hati;Aman;Aman;Aman;Perlu Hati-hati
+254;Sate, Penyu;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;3.30 g;179,0;13,3;22,5;3,5;0,0;0;0,0;Aman;Aman;Perlu Hati-hati;Aman;Aman
+255;Widaran;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.30 g;424,0;80,7;1,3;10,7;0,0;0;0,2;Tidak Disarankan;Aman;Aman;Perlu Hati-hati;Aman
+256;Sunduk Lawang;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;181,0;32,4;1,9;1,3;0,0;0;0,0;Aman;Aman;Aman;Aman;Aman
+257;Es Krim Walls Cappuccino;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;70,0;19,0;1,0;8,0;10,0;15;1,0;Perlu Hati-hati;Aman;Aman;Aman;Perlu Hati-hati
+258;Kabuto;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.60 g;250,0;35,4;2,6;2,5;0,0;2;1,8;Aman;Aman;Aman;Aman;Aman
+259;Minyak Kacang Tanah;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0 g;902,0;0,0;0,0;100,0;0,0;0;0,0;Tidak Disarankan;Tidak Disarankan;Aman;Tidak Disarankan;Tidak Disarankan
+260;Pop Mie Pake Nasi;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;7 g;350,0;48,0;7,0;15,0;0,0;1370;0,0;Aman;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+261;Cold Stone Creamery Chocolate Devotion;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;3 g;870,0;108,0;13,0;45,0;91,0;0;3,0;Tidak Disarankan;Tidak Disarankan;Aman;Tidak Disarankan;Tidak Disarankan
+262;Starbucks Cappuccino (Wholemilk);TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;7 g;140,0;12,0;7,0;7,0;0,0;0;0,0;Aman;Aman;Aman;Aman;Aman
+263;Good Day Cappuccino;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;170,0;32,0;1,0;3,5;25,0;0;1,0;Tidak Disarankan;Aman;Aman;Aman;Tidak Disarankan
+264;Markisa Squash, Bd;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.20 g;104,0;23,7;1,2;0,5;0,0;40;0,0;Aman;Aman;Aman;Aman;Aman
+265;Hokben Tori Ball;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;7 g;250,0;15,0;7,0;14,0;0,0;0;0,0;Aman;Perlu Hati-hati;Aman;Perlu Hati-hati;Perlu Hati-hati
+266;Oncom Ampas Kacang Hijau;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.70 g;376,0;65,7;14,9;6,0;0,0;0;12,3;Perlu Hati-hati;Aman;Aman;Aman;Aman
+267;Origo Coffe Es Kopi Susu;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;6.23 g;191,0;25,9;6,2;7,2;20,5;0;0,0;Tidak Disarankan;Aman;Aman;Aman;Tidak Disarankan
+268;Yogurt Frozen Pinkberry (Besar);TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0 g;390,0;81,0;15,0;1,0;77,0;0;0,0;Tidak Disarankan;Aman;Aman;Aman;Tidak Disarankan
+269;Kue Bangen;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2.20 g;442,0;74,2;3,3;14,7;0,0;0;0,0;Perlu Hati-hati;Perlu Hati-hati;Aman;Perlu Hati-hati;Perlu Hati-hati
+270;Saus Curry;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;70,0;7,0;1,0;4,5;5,0;0;1,0;Aman;Aman;Aman;Aman;Aman
+271;Berilla Collezione Lasagne All'Uovo;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;11 g;370,0;71,0;11,0;4,0;0,0;30;0,0;Perlu Hati-hati;Aman;Aman;Aman;Aman
+272;Promina Milky Beras Merah;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;8 g;210,0;35,0;8,0;4,5;0,0;150;0,0;Aman;Aman;Aman;Aman;Aman
+273;Gadung Kukus;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.80 g;88,0;20,9;0,6;0,3;0,0;6;0,9;Aman;Aman;Aman;Aman;Aman
+274;Permen Frozz Mint;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0 g;0,0;1,0;0,0;0,0;0,0;0;0,0;Aman;Aman;Aman;Aman;Aman
+275;Prenagen Esensis Susu Bubuk Rasa Moka;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;7 g;150,0;29,0;7,0;1,0;0,0;110;0,0;Aman;Aman;Aman;Aman;Aman
+276;Kewpie Tomat Pedas;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;80,0;5,0;1,0;6,0;0,0;350;0,0;Aman;Aman;Aman;Aman;Aman
+277;Nissin Gekikara Ramen Rasa Ayam Pedas;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;7 g;360,0;52,0;7,0;14,0;0,0;1030;0,0;Aman;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+278;Yogurt Mixed Berry;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;4 g;140,0;22,0;4,0;4,0;0,0;30;4,0;Aman;Aman;Aman;Aman;Aman
+279;Susu Bebelove 6-12Bln;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.80 g;140,0;18,0;3,0;6,0;16,2;64;0,8;Tidak Disarankan;Aman;Aman;Aman;Tidak Disarankan
+280;Tekokak Kering;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;8.10 g;302,0;72,6;8,3;1,7;0,0;9;21,2;Perlu Hati-hati;Aman;Aman;Aman;Aman
+281;Tedong Pallu Basa;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.70 g;83,0;2,8;10,4;3,4;0,0;397;0,0;Aman;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati;Aman
+282;Gekikara Ramen 109 Gram;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;6 g;160,0;74,0;9,0;18,0;4,0;1200;6,0;Perlu Hati-hati;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+283;Sawo Duren;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.60 g;64,0;8,0;1,0;3,1;0,0;13;0,8;Aman;Aman;Aman;Aman;Aman
+284;Sari Wangi Teh Hitam Jahe & Kunyit;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0 g;0,0;0,0;0,0;0,0;0,0;10;0,0;Aman;Aman;Aman;Aman;Aman
+285;Onde-Onde;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.60 g;336,0;57,9;4,0;9,8;0,0;0;0,0;Perlu Hati-hati;Aman;Aman;Aman;Aman
+286;Saus Sambal;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0 g;27,0;6,7;0,0;0,0;6,5;0;0,0;Perlu Hati-hati;Aman;Aman;Aman;Perlu Hati-hati
+287;Sirup Pirous;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.20 g;228,0;55,9;0,2;0,4;0,0;3;0,0;Perlu Hati-hati;Aman;Aman;Aman;Aman
+288;Kopi Hitam Tanpa Gula;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.28 g;2,0;0,1;0,3;0,1;0,0;0;0,0;Aman;Aman;Aman;Aman;Aman
+289;Sambal Terasi Kokita;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;30,0;5,0;1,0;1,0;1,0;0;0,0;Aman;Aman;Aman;Aman;Aman
+290;Teh Botol Sosro Less Sugar;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0 g;90,0;22,0;0,0;0,0;22,0;0;0,0;Tidak Disarankan;Aman;Aman;Aman;Tidak Disarankan
+291;Pasta La Fonte Spaghetti With Chicken Sauce;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;4 g;340,0;57,0;10,0;8,0;0,0;0;4,0;Perlu Hati-hati;Aman;Aman;Aman;Aman
+292;Kacang Tanah Sangan Tanpa Selaput;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2.70 g;559,0;23,6;26,9;44,2;0,0;33;2,6;Tidak Disarankan;Tidak Disarankan;Perlu Hati-hati;Tidak Disarankan;Tidak Disarankan
+293;Yummy Bites Originak;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2 g;50,0;8,0;2,0;1,0;2,0;35;0,0;Aman;Aman;Aman;Aman;Aman
+294;Batar Daan;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.70 g;107,0;19,6;2,2;2,2;0,0;200;0,0;Aman;Aman;Aman;Aman;Aman
+295;Beef Teriyaki;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.90 g;151,0;22,3;8,6;3,1;0,0;377;0,3;Aman;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati;Aman
+296;Pasta La Fonte Spaghetti With Bolognese Sauce;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;6 g;420,0;93,0;10,0;0,0;0,0;0;6,0;Tidak Disarankan;Aman;Aman;Perlu Hati-hati;Aman
+297;Susu My Protein Impact Whey Protein;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.50 g;105,0;3,0;20,0;1,8;1,6;0;0,5;Aman;Aman;Aman;Aman;Aman
+298;Saboko Sardin;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;7.90 g;110,0;4,9;12,9;4,3;0,0;200;0,0;Aman;Aman;Aman;Aman;Aman
+299;Gilus Mix Aroma Vanila (Isi 10 Sachet);TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;90,0;21,0;1,0;0,5;17,0;0;0,0;Tidak Disarankan;Aman;Aman;Aman;Tidak Disarankan
+300;Cheesecake Factory Hot Fudge Sundae;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;6 g;1310,0;116,0;20,0;86,0;94,0;0;6,0;Tidak Disarankan;Tidak Disarankan;Aman;Tidak Disarankan;Tidak Disarankan
+301;Lupis Ketan;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.60 g;164,0;34,5;1,8;2,1;0,0;0;0,7;Aman;Aman;Aman;Aman;Aman
+302;Nutrisari Florida Orange;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0 g;50,0;13,0;0,0;0,0;11,0;0;0,0;Tidak Disarankan;Aman;Aman;Aman;Tidak Disarankan
+303;Sirsak;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.70 g;65,0;16,3;1,0;0,3;0,0;2;3,2;Aman;Aman;Aman;Aman;Aman
+304;Kacang Hijau Var. Bakti, Kering;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;3.10 g;350,0;70,7;17,1;1,8;0,0;46;5,7;Perlu Hati-hati;Aman;Aman;Aman;Aman
+305;Moon Tahu;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.80 g;128,0;1,3;8,0;10,0;0,0;393;0,2;Aman;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati;Aman
+306;Outback Steackhouse Ribeye;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;58 g;540,0;0,0;58,0;35,0;0,0;0;0,0;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+307;Tim Tam Chocolate;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2 g;150,0;21,0;2,0;7,0;0,0;0;0,0;Aman;Aman;Aman;Aman;Aman
+308;Saladstop Sea Breeze;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;6.20 g;379,3;17,4;29,5;23,0;7,9;2032;6,2;Perlu Hati-hati;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+309;Tini Mini Biti;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;60,0;8,0;1,0;2,5;0,0;140;0,0;Aman;Aman;Aman;Aman;Aman
+310;Susu Mama Minuman Khusus Ibu Hamil & Menyusui Rasa Cokelat;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;9 g;190,0;26,0;9,0;5,0;0,0;115;0,0;Aman;Aman;Aman;Aman;Aman
+311;Bebelac Gold;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2 g;50,0;24,0;6,0;6,0;17,0;75;2,0;Tidak Disarankan;Aman;Aman;Aman;Tidak Disarankan
+312;Gery Saluut Malkist;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2 g;130,0;19,0;2,0;5,0;5,0;0;0,0;Aman;Aman;Aman;Aman;Aman
+313;Petis Udang Kering;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;7.10 g;345,0;59,3;23,8;1,4;0,0;11998;0,0;Perlu Hati-hati;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+314;Delfi Chacha Peanut;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;3 g;160,0;17,0;3,0;8,0;0,0;10;0,0;Aman;Aman;Aman;Aman;Aman
+315;"Sereal Energen ""Kacang Hijau""";TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;25,0;24,0;2,0;3,0;16,0;70;1,0;Tidak Disarankan;Aman;Aman;Aman;Tidak Disarankan
+316;Ichitan Thailand Milk Tea;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;3 g;50,0;36,0;3,0;6,0;25,0;160;0,0;Tidak Disarankan;Aman;Aman;Aman;Tidak Disarankan
+317;Bou Ninahu Ndamate;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2.10 g;79,0;1,1;6,3;1,0;0,0;67;0,0;Aman;Aman;Aman;Aman;Aman
+318;Kfc Extra Crispy Paha Bawah;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;10 g;170,0;5,0;10,0;12,0;0,0;0;0,0;Aman;Aman;Aman;Aman;Aman
+319;Rica-Rica Taipa;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.40 g;49,0;10,0;1,6;0,3;0,0;426;0,0;Aman;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati;Aman
+320;Cheesecake Factory Ultimate Red Velvet Cake Cheesecake;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;1570,0;125,0;14,0;116,0;105,0;0;1,0;Tidak Disarankan;Tidak Disarankan;Aman;Tidak Disarankan;Tidak Disarankan
+321;Susu Dancow Rasa Coklat;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;5 g;160,0;23,0;5,0;6,0;0,0;100;0,0;Aman;Aman;Aman;Aman;Aman
+322;Cimory Soyamilk;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;10 g;260,0;42,0;10,0;6,0;18,0;0;0,0;Tidak Disarankan;Aman;Aman;Aman;Tidak Disarankan
+323;Good Day Cappuccino With Cocoa Granule;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;110,0;21,0;1,0;2,5;17,0;10;1,0;Tidak Disarankan;Aman;Aman;Aman;Tidak Disarankan
+324;Susu Kedelai V Soy Multigrain;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;6.10 g;169,0;20,4;6,1;6,9;16,3;0;0,0;Tidak Disarankan;Aman;Aman;Aman;Tidak Disarankan
+325;Happytos;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;144,0;16,0;2,0;7,0;0,0;0;1,0;Aman;Aman;Aman;Aman;Aman
+326;Prenagen Esensis;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;6 g;150,0;29,0;6,0;1,0;0,0;150;0,0;Aman;Aman;Aman;Aman;Aman
+327;Krupuk Bocah Tua (Mentah);TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;340,0;84,0;1,0;0,0;0,0;1570;0,0;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+328;Kakicak;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.90 g;296,0;36,7;3,4;15,1;0,0;0;0,0;Aman;Perlu Hati-hati;Aman;Perlu Hati-hati;Perlu Hati-hati
+329;Bubur Sagu;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.30 g;167,0;33,0;0,2;4,0;0,0;7;0,0;Aman;Aman;Aman;Aman;Aman
+330;Susu Ultra Rasa Strawberry;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;6 g;140,0;22,0;6,0;3,5;0,0;50;0,0;Aman;Aman;Aman;Aman;Aman
+331;So You Minuman Kedelai;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;4 g;100,0;15,0;4,0;2,5;11,0;0;0,0;Tidak Disarankan;Aman;Aman;Aman;Tidak Disarankan
+332;Saus Hoisin;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;100,0;22,0;1,0;0,5;21,0;0;1,0;Tidak Disarankan;Aman;Aman;Aman;Tidak Disarankan
+333;Beras Siger;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.70 g;344,0;28,3;1,1;0,2;0,0;106;5,6;Aman;Aman;Aman;Aman;Aman
+334;Sushi Hand Roll Shrimp;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;90,0;9,0;8,0;2,0;0,5;0;1,0;Aman;Aman;Aman;Aman;Aman
+335;Jambu Biji Putih Tidak Berbiji;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.60 g;61,0;15,4;0,9;0,3;0,0;20;4,5;Aman;Aman;Aman;Aman;Aman
+336;Cheesecake Factory Carrot Cake;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;5 g;1710,0;146,0;15,0;122,0;117,0;0;5,0;Tidak Disarankan;Tidak Disarankan;Aman;Tidak Disarankan;Tidak Disarankan
+337;Sowa;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;10 g;48,0;9,1;1,6;0,6;0,0;9;45,0;Aman;Aman;Aman;Aman;Aman
+338;Mujahir Acar Kuning;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;4.60 g;330,0;12,1;17,8;23,4;0,0;0;1,1;Aman;Tidak Disarankan;Aman;Tidak Disarankan;Tidak Disarankan
+339;Starbucks Iced Caffe Latte (Notfat Milk);TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;8 g;90,0;13,0;8,0;0,0;0,0;0;0,0;Aman;Aman;Aman;Aman;Aman
+340;Saladstop Hail Caesar W/O Chicken;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;3.90 g;471,9;19,0;22,8;34,3;3,5;0;3,9;Perlu Hati-hati;Tidak Disarankan;Perlu Hati-hati;Tidak Disarankan;Tidak Disarankan
+341;Auntie Anne Sour Cream And Onion Pretzel;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2 g;360,0;68,0;9,0;5,0;12,0;0;2,0;Tidak Disarankan;Aman;Aman;Aman;Tidak Disarankan
+342;Japilus;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2.70 g;500,0;67,3;1,2;25,1;0,0;0;0,4;Perlu Hati-hati;Tidak Disarankan;Aman;Tidak Disarankan;Tidak Disarankan
+343;Aqua;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0 g;0,0;0,0;0,0;0,0;0,0;0;0,0;Aman;Aman;Aman;Aman;Aman
+344;Lovy Cookies Coffeeccino;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2 g;150,0;20,0;2,0;7,0;7,0;0;0,0;Perlu Hati-hati;Aman;Aman;Aman;Perlu Hati-hati
+345;Tauco Cap Beruang, Cake;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;8.40 g;347,0;67,6;7,4;5,2;0,0;0;3,2;Perlu Hati-hati;Aman;Aman;Aman;Aman
+346;Bango Kecap Manis (400 Ml);TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0 g;60,0;15,0;0,0;0,0;13,0;400;0,0;Tidak Disarankan;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati;Tidak Disarankan
+347;Adem Sari Herbal Lemon;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0 g;60,0;16,0;0,0;0,0;14,0;65;0,0;Tidak Disarankan;Aman;Aman;Aman;Tidak Disarankan
+348;Jules Drestrooper Speculoos;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;3 g;545,0;53,0;3,0;35,0;41,0;600;0,0;Tidak Disarankan;Tidak Disarankan;Perlu Hati-hati;Tidak Disarankan;Tidak Disarankan
+349;Susu Ultra Milk Full Cream (Kotak);TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;8 g;150,0;12,0;8,0;8,0;0,0;0;0,0;Aman;Aman;Aman;Aman;Aman
+350;Bantal;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.60 g;190,0;43,5;3,3;0,3;0,0;164;3,4;Aman;Aman;Aman;Aman;Aman
+351;Starbucks Iced Caffe Latte (Wholemilk);TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;8 g;120,0;13,0;8,0;7,0;0,0;0;0,0;Aman;Aman;Aman;Aman;Aman
+352;Gowell Sereal & Susu Rasa Taro;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2 g;120,0;23,0;2,0;2,5;0,0;165;0,0;Aman;Aman;Aman;Aman;Aman
+353;Mom'S Recipe Silky Pudding Rasa Permen Karet (155 G);TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;3 g;130,0;24,0;3,0;3,0;17,0;40;0,0;Tidak Disarankan;Aman;Aman;Aman;Tidak Disarankan
+354;Kopi Good Day The Original;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;90,0;16,0;1,0;2,5;13,0;0;1,0;Tidak Disarankan;Aman;Aman;Aman;Tidak Disarankan
+355;Pastel;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.50 g;307,0;42,4;4,5;13,3;0,0;0;0,0;Aman;Perlu Hati-hati;Aman;Perlu Hati-hati;Perlu Hati-hati
+356;Cheetos Puffs;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.90 g;160,0;16,0;2,0;10,0;0,9;0;0,9;Aman;Aman;Aman;Aman;Aman
+357;Koya Mirasa;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.60 g;370,0;82,2;8,0;1,0;0,0;0;0,4;Tidak Disarankan;Aman;Aman;Aman;Aman
+358;Cimory Yogurt Drink;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;26 g;180,0;32,0;6,0;2,0;0,0;0;26,0;Aman;Aman;Aman;Aman;Aman
+359;Gemez Enaak Snack Mi;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2 g;40,0;13,0;2,0;4,0;0,0;240;0,0;Aman;Aman;Aman;Aman;Aman
+360;Royco Kaldu Sapi;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0 g;0,0;0,0;0,0;0,0;0,0;0;0,0;Aman;Aman;Aman;Aman;Aman
+361;Lumpia Sayur;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.60 g;63,0;7,4;2,0;2,8;0,8;207;0,6;Aman;Aman;Aman;Aman;Aman
+362;Sayur Ndusuk;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;3.10 g;49,0;3,6;3,1;2,5;0,0;1011;0,0;Aman;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+363;Japato Potato Chips Rasa Happy Honey Butter;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;100,0;13,0;1,0;5,0;0,0;270;0,0;Aman;Aman;Aman;Aman;Aman
+364;Vodka;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.46 g;43,0;3,6;0,5;0,0;0,0;0;0,0;Aman;Aman;Aman;Aman;Aman
+365;Martabak Mesir;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.10 g;278,0;45,0;5,1;8,6;0,0;193;0,0;Aman;Aman;Aman;Aman;Aman
+366;Gatot;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.40 g;347,0;83,8;1,3;0,7;0,0;28;5,8;Tidak Disarankan;Aman;Aman;Aman;Aman
+367;Jangang Bintatoeng;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2.40 g;107,0;16,5;5,3;2,2;0,0;482;0,0;Aman;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati
+368;Keripik Qtela Ubi Ungu;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0 g;100,0;14,0;0,0;5,0;3,0;0;0,0;Aman;Aman;Aman;Aman;Aman
+369;Koro Loke, Biji;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.60 g;33,0;7,9;2,7;0,2;0,0;2;3,5;Aman;Aman;Aman;Aman;Aman
+370;Mi Golosor;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.20 g;71,0;15,9;0,2;0,8;0,0;0;0,1;Aman;Aman;Aman;Aman;Aman
+371;Permen Xylitol Fresh Mint;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0 g;10,0;3,0;0,0;0,0;0,0;0;0,0;Aman;Aman;Aman;Aman;Aman
+372;Kacang Kedelai Goreng;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;3.70 g;521,0;22,9;32,2;37,7;0,0;3492;7,6;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+373;Good Time Cookies;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;50,0;21,0;2,0;6,0;10,0;220;1,0;Perlu Hati-hati;Aman;Aman;Aman;Perlu Hati-hati
+374;Mie Kuah Gaga 100 Xtra Pedas  Jalapeno;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;9 g;120,0;43,0;9,0;13,0;2,0;1320;0,0;Aman;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+375;Es Krim;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.80 g;210,0;20,6;4,0;12,5;0,0;78;0,0;Aman;Aman;Aman;Aman;Aman
+376;Soesnack Cheese;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;45,0;3,0;1,0;3,5;0,0;35;0,0;Aman;Aman;Aman;Aman;Aman
+377;Keju;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;5.30 g;326,0;13,1;22,8;20,3;0,0;1410;0,0;Aman;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+378;Enting-Enting Gepuk Kacang Tanah;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.40 g;524,0;52,0;13,3;29,2;0,0;0;0,2;Tidak Disarankan;Tidak Disarankan;Aman;Tidak Disarankan;Tidak Disarankan
+379;Dancow Fortigro Rasa Vanilla;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;5 g;50,0;14,0;5,0;6,0;11,0;90;0,0;Tidak Disarankan;Aman;Aman;Aman;Tidak Disarankan
+380;Ares,Sayur;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;3 g;113,0;11,2;0,9;7,2;0,0;1413;4,7;Aman;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+381;Nestle Milo 3In1 Activ-Go (Malt);TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;140,0;25,0;4,0;3,0;0,0;80;1,0;Aman;Aman;Aman;Aman;Aman
+382;Kacang Atom;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2.20 g;533,0;28,8;27,8;38,1;0,0;0;2,5;Tidak Disarankan;Tidak Disarankan;Perlu Hati-hati;Tidak Disarankan;Tidak Disarankan
+383;Kopi Seduh;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.74 g;5,0;0,4;0,7;0,0;0,0;0;0,0;Aman;Aman;Aman;Aman;Aman
+384;Kacang Tanah Rebus Dengan Kulit;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2.30 g;360,0;12,8;13,5;31,2;0,0;32;0,0;Aman;Tidak Disarankan;Aman;Tidak Disarankan;Tidak Disarankan
+385;Klepon;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;4.75 g;366,0;65,8;4,8;9,3;0,0;79;0,0;Perlu Hati-hati;Aman;Aman;Aman;Aman
+386;Sayur Umbut Kelapa;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.30 g;67,0;5,1;5,2;2,9;0,0;313;1,4;Aman;Aman;Aman;Aman;Aman
+387;Croissant;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;180,0;21,0;3,0;9,0;0,0;0;1,0;Aman;Aman;Aman;Aman;Aman
+388;Goldenfil Choco Crunchy;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;30,0;13,0;1,0;6,0;10,0;20;0,0;Perlu Hati-hati;Aman;Aman;Aman;Perlu Hati-hati
+389;Kacang Endel, Biji;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2 g;331,0;58,0;25,0;1,0;0,0;12;23,6;Perlu Hati-hati;Aman;Perlu Hati-hati;Aman;Aman
+390;Kwaci;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;3.70 g;515,0;13,8;30,6;42,1;0,0;124;13,6;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+391;Mie Celon;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.20 g;102,0;17,8;3,0;2,1;0,0;451;0,0;Aman;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati
+392;Bentul Kukus;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.90 g;71,0;15,4;2,3;0,3;0,0;0;0,5;Aman;Aman;Aman;Aman;Aman
+393;Kereput;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;580,0;51,1;4,8;39,6;0,0;0;0,0;Tidak Disarankan;Tidak Disarankan;Aman;Tidak Disarankan;Tidak Disarankan
+394;Enting-Enting Gepuk Hello Kity;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;538,0;52,6;13,6;30,3;0,0;0;0,2;Tidak Disarankan;Tidak Disarankan;Aman;Tidak Disarankan;Tidak Disarankan
+395;Mcdonald Big Mac Burger;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;3 g;540,0;46,0;25,0;28,0;9,0;0;3,0;Tidak Disarankan;Tidak Disarankan;Perlu Hati-hati;Tidak Disarankan;Tidak Disarankan
+396;Kentang Rebus;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2.50 g;76,0;17,7;1,4;0,1;5,7;27;2,5;Perlu Hati-hati;Aman;Aman;Aman;Perlu Hati-hati
+397;Qtela Tempe;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;4 g;110,0;8,0;4,0;7,0;0,0;0;0,0;Aman;Aman;Aman;Aman;Aman
+398;Puffies Soes Crunchy Cheese;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;30,0;6,0;2,0;6,0;0,0;120;1,0;Aman;Aman;Aman;Aman;Aman
+399;Elle Vire Yogurt;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.40 g;90,0;13,0;2,3;3,1;11,0;0;0,4;Tidak Disarankan;Aman;Aman;Aman;Tidak Disarankan
+400;Geplak Jahe;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2.50 g;462,0;57,7;3,1;14,4;0,0;0;3,3;Perlu Hati-hati;Perlu Hati-hati;Aman;Perlu Hati-hati;Perlu Hati-hati
+401;San Remo Sauce Tomato Basil;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2 g;96,0;11,5;2,0;4,6;7,4;0;0,0;Perlu Hati-hati;Aman;Aman;Aman;Perlu Hati-hati
+402;Kapurung;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.60 g;41,0;7,8;2,0;0,3;0,0;185;2,0;Aman;Aman;Aman;Aman;Aman
+403;Masekat;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.80 g;369,0;74,1;2,1;7,0;0,0;141;4,0;Perlu Hati-hati;Aman;Aman;Aman;Aman
+404;Jagung Gerontol;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.80 g;156,0;33,3;2,7;1,3;0,0;0;1,0;Aman;Aman;Aman;Aman;Aman
+405;Kfc Extra Crispy Sayap;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;10 g;170,0;5,0;10,0;13,0;0,0;0;0,0;Aman;Aman;Aman;Aman;Aman
+406;Ultramilk Law Fat Source Of Calcium;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;7 g;90,0;11,0;7,0;2,5;0,0;105;0,0;Aman;Aman;Aman;Aman;Aman
+407;Nestle Nestum;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;130,0;27,0;3,0;1,5;9,0;0;1,0;Perlu Hati-hati;Aman;Aman;Aman;Perlu Hati-hati
+408;Haverjoy Havermix Instant Oats & Choco Chips;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;4 g;25,0;25,0;4,0;3,0;0,0;10;0,0;Aman;Aman;Aman;Aman;Aman
+409;Cashew;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;3.30 g;553,0;30,2;18,2;43,9;0,0;0;3,3;Tidak Disarankan;Tidak Disarankan;Aman;Tidak Disarankan;Tidak Disarankan
+410;Del Monte Barbaque Sauce (250 G);TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0 g;60,0;14,0;0,0;0,0;10,0;880;0,0;Perlu Hati-hati;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+411;Cap Cai / Capcay / Cap Cay, Sayur;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;97,0;4,2;5,8;6,3;0,0;405;0,6;Aman;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati;Aman
+412;Morin Mixed Fruit Jam;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0 g;0,0;11,0;0,0;0,0;9,0;0;0,0;Perlu Hati-hati;Aman;Aman;Aman;Perlu Hati-hati
+413;Sirup Tropicana Sirup Slim Sirup Orange;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0 g;5,0;0,0;0,0;0,0;0,0;0;0,0;Aman;Aman;Aman;Aman;Aman
+414;Lepok / Ubi Rumput;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.90 g;181,0;39,8;2,8;1,2;0,0;116;10,7;Aman;Aman;Aman;Aman;Aman
+415;Kopiko Coffe Candy;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0 g;40,0;8,0;0,0;1,0;6,0;0;0,0;Perlu Hati-hati;Aman;Aman;Aman;Perlu Hati-hati
+416;Yoshinoya Teriyaki (Large Bowl);TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;9 g;1140,0;165,0;66,0;25,0;25,0;0;9,0;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+417;Bobengka;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.60 g;225,0;45,2;5,3;2,6;0,0;0;0,0;Aman;Aman;Aman;Aman;Aman
+418;Yogurt Greek Yummy Strawberry;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;8 g;120,0;16,0;8,0;3,0;9,0;70;0,0;Perlu Hati-hati;Aman;Aman;Aman;Perlu Hati-hati
+419;Ketan Hitam, Tapai;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.60 g;166,0;34,4;3,8;1,0;0,0;5;0,3;Aman;Aman;Aman;Aman;Aman
+420;Pocky Chocolate;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;3 g;230,0;32,0;3,0;10,0;12,0;0;0,0;Tidak Disarankan;Aman;Aman;Aman;Tidak Disarankan
+421;Subway Steak And Cheese Sandwich;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2 g;360,0;43,0;24,0;10,0;5,0;0;2,0;Aman;Aman;Perlu Hati-hati;Aman;Aman
+422;Kacang Panjang Biji;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.40 g;357,0;68,6;17,3;1,5;0,0;16;10,6;Perlu Hati-hati;Aman;Aman;Aman;Aman
+423;Cuka;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.30 g;21,0;5,0;0,1;0,1;0,0;21;0,0;Aman;Aman;Aman;Aman;Aman
+424;Ongol-Ongol Sagu;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.50 g;111,0;21,2;0,3;2,7;0,0;0;0,3;Aman;Aman;Aman;Aman;Aman
+425;Tumis Bandeng;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.90 g;189,0;0,6;11,3;15,7;0,0;314;0,0;Aman;Perlu Hati-hati;Aman;Perlu Hati-hati;Perlu Hati-hati
+426;Cold Stone Creamery Oreo Overload;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;910,0;115,0;12,0;49,0;92,0;0;1,0;Tidak Disarankan;Tidak Disarankan;Aman;Tidak Disarankan;Tidak Disarankan
+427;Mytea Teh Oolong 450 Ml;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0 g;0,0;18,0;0,0;0,0;0,0;20;0,0;Aman;Aman;Aman;Aman;Aman
+428;Tony Roma'S The Original Baby Back Ribs;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0 g;563,0;55,0;30,0;25,0;50,0;0;0,0;Tidak Disarankan;Tidak Disarankan;Perlu Hati-hati;Tidak Disarankan;Tidak Disarankan
+429;Paku Hinela Wulelenggapaya;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;3.10 g;77,0;5,4;3,5;4,6;0,0;469;3,6;Aman;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati
+430;Teh Javana;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0 g;0,0;28,0;0,0;0,0;28,0;75;0,0;Tidak Disarankan;Aman;Aman;Aman;Tidak Disarankan
+431;Steamed Beancurd Sheet Roll;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;6.20 g;150,0;3,0;6,2;12,0;0,0;250;0,0;Aman;Aman;Aman;Aman;Aman
+432;Pizza Hut Super Supreme;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;3 g;410,0;37,0;16,0;22,0;2,0;0;3,0;Perlu Hati-hati;Tidak Disarankan;Aman;Tidak Disarankan;Tidak Disarankan
+433;Nopia Spesial;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.30 g;387,0;74,3;5,3;7,6;0,0;0;0,3;Perlu Hati-hati;Aman;Aman;Aman;Aman
+434;Yogurt Frozen Pinkberry (Medium);TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0 g;240,0;50,0;9,0;0,0;47,0;0;0,0;Tidak Disarankan;Aman;Aman;Aman;Tidak Disarankan
+435;Mie Sedaap Baso Spesial;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;6 g;340,0;47,0;9,0;13,0;2,0;0;6,0;Aman;Aman;Aman;Aman;Aman
+436;Tauji Cap Singa;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;6.20 g;277,0;49,6;9,1;4,7;0,0;0;1,2;Aman;Aman;Aman;Aman;Aman
+437;Royco Ayam Bumbu Rujak;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0 g;10,0;2,0;0,0;0,0;2,0;0;0,0;Aman;Aman;Aman;Aman;Aman
+438;Pempek Telur;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.90 g;156,0;28,3;4,7;2,7;0,0;448;0,0;Aman;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati
+439;Asinan Bogor,Sayuran;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.70 g;98,0;14,8;3,9;2,6;0,0;483;0,5;Aman;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati
+440;Saus Char Siu (Chinese Bbq);TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0 g;60,0;14,0;0,0;0,0;13,0;0;0,0;Tidak Disarankan;Aman;Aman;Aman;Tidak Disarankan
+441;Pop Ice Rasa Cokelat;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;10,0;22,0;1,0;1,0;17,0;35;0,0;Tidak Disarankan;Aman;Aman;Aman;Tidak Disarankan
+442;Chatime Mango Smoothie;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.50 g;228,0;55,5;0,5;0,5;54,0;0;0,0;Tidak Disarankan;Aman;Aman;Aman;Tidak Disarankan
+443;Kewpie Thousand Island;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;70,0;4,0;1,0;6,0;0,0;260;0,0;Aman;Aman;Aman;Aman;Aman
+444;Bouiki Ninahu Nggaluku;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;5.30 g;94,0;10,8;7,8;2,2;0,0;58;0,0;Aman;Aman;Aman;Aman;Aman
+445;Teh Celup Sosro;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0 g;0,0;0,0;0,0;0,0;0,0;0;0,0;Aman;Aman;Aman;Aman;Aman
+446;Kacang Gude Rebus;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.50 g;147,0;27,5;9,0;0,5;0,0;14;3,4;Aman;Aman;Aman;Aman;Aman
+447;Tekwan;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.10 g;53,0;9,4;1,9;0,9;0,0;174;0,0;Aman;Aman;Aman;Aman;Aman
+448;Es Krim Diamond Durian;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2 g;100,0;12,0;2,0;6,0;9,0;0;0,0;Perlu Hati-hati;Aman;Aman;Aman;Perlu Hati-hati
+449;Starbucks Caffe Americano;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;15,0;3,0;1,0;0,0;0,0;0;0,0;Aman;Aman;Aman;Aman;Aman
+450;Kue Bangket;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.90 g;388,0;80,3;1,5;1,2;0,0;67;0,0;Tidak Disarankan;Aman;Aman;Aman;Aman
+451;Maggi Magic Lezat Bumbu Penyedap;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;5,0;1,0;1,0;0,0;0,0;970;0,0;Aman;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+452;Yummy Bites Banana Flavor;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2 g;190,0;44,0;2,0;0,0;4,0;130;0,0;Aman;Aman;Aman;Aman;Aman
+453;Yoshinoya Veggie Beef Bowl (Large Bowl);TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;9 g;960,0;141,0;35,0;29,0;8,0;0;9,0;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+454;Pop Ice Mangga;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;15,0;22,0;1,0;1,5;15,0;15;0,0;Tidak Disarankan;Aman;Aman;Aman;Tidak Disarankan
+455;Beef Burger;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2.20 g;258,0;32,5;10,6;9,5;0,0;572;0,4;Aman;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati
+456;Sukiyaki;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.80 g;75,0;12,2;5,6;0,4;0,0;426;0,2;Aman;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati;Aman
+457;Brem;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.90 g;249,0;58,0;3,4;0,4;0,0;0;0,0;Perlu Hati-hati;Aman;Aman;Aman;Aman
+458;Jasjus Rasa Lemon;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0 g;25,0;6,0;0,0;0,0;5,0;15;0,0;Aman;Aman;Aman;Aman;Aman
+459;Kacang Gude, Biji Kering;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;4.20 g;316,0;58,0;20,7;1,0;0,0;16;4,6;Perlu Hati-hati;Aman;Perlu Hati-hati;Aman;Aman
+460;Donat Krispy Kreme Mini Original Glazed;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.30 g;83,3;10,0;1,0;4,3;4,7;0;0,3;Aman;Aman;Aman;Aman;Aman
+461;Susu Ultra Milk Low Fat;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;7 g;90,0;11,0;7,0;2,5;0,0;105;0,0;Aman;Aman;Aman;Aman;Aman
+462;Sayur Sop;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2.70 g;27,0;1,0;1,3;2,0;0,0;0;0,3;Aman;Aman;Aman;Aman;Aman
+463;Wrp On The Go (Cokelat);TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;6 g;150,0;24,0;7,0;3,0;16,0;0;6,0;Tidak Disarankan;Aman;Aman;Aman;Tidak Disarankan
+464;Susu Tango Kido Rasa Banana Pudding;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;10 g;90,0;15,0;10,0;2,5;0,0;140;0,0;Aman;Aman;Aman;Aman;Aman
+465;Soto Jeroan;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.10 g;92,0;1,4;11,8;4,3;0,0;363;0,0;Aman;Aman;Aman;Aman;Aman
+466;Minyak Hati Hiu;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0 g;902,0;0,0;0,0;100,0;0,0;0;0,0;Tidak Disarankan;Tidak Disarankan;Aman;Tidak Disarankan;Tidak Disarankan
+467;Nutricake Brownies Coklat;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2 g;160,0;33,0;2,0;2,5;0,0;90;0,0;Aman;Aman;Aman;Aman;Aman
+468;Nestle Air Minum;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0 g;0,0;0,0;0,0;0,0;0,0;0;0,0;Aman;Aman;Aman;Aman;Aman
+469;Jagung Pipil Var, Metro,Kering;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.30 g;368,0;78,0;5,5;4,6;0,0;1;2,9;Tidak Disarankan;Aman;Aman;Aman;Aman
+470;Yeo'S Chrysantenum Tea;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0 g;90,0;22,0;0,0;0,0;22,0;0;0,0;Tidak Disarankan;Aman;Aman;Aman;Tidak Disarankan
+471;Khong Guan Malkist Seaweed;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;90,0;12,0;1,0;3,5;2,0;0;0,0;Aman;Aman;Aman;Aman;Aman
+472;Frisian Flag Belgian Chocolate Low Fat;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;7 g;150,0;25,0;7,0;2,5;19,0;100;0,0;Tidak Disarankan;Aman;Aman;Aman;Tidak Disarankan
+473;Chatime Hazelnut Milk Tea (No Sugar);TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;185,0;20,5;1,0;11,0;15,0;0;0,0;Tidak Disarankan;Aman;Aman;Aman;Tidak Disarankan
+474;Mom'S Recipe Silky Pudding Rasa Cokelat (155 G);TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;3 g;130,0;23,0;3,0;3,5;17,0;35;0,0;Tidak Disarankan;Aman;Aman;Aman;Tidak Disarankan
+475;Pizza Hut Deluxe Cheese;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;3 g;380,0;37,0;16,0;19,0;1,0;0;3,0;Aman;Perlu Hati-hati;Aman;Tidak Disarankan;Tidak Disarankan
+476;Getuk Singkong;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.10 g;204,0;47,4;0,5;1,4;0,0;0;0,8;Aman;Aman;Aman;Aman;Aman
+477;Ganyong Rebus;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.10 g;100,0;23,8;0,8;0,2;0,0;0;0,9;Aman;Aman;Aman;Aman;Aman
+478;Kin Bulgarian Style Yogurt Strawberry;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;4 g;35,0;29,0;4,0;3,5;27,0;50;0,0;Tidak Disarankan;Aman;Aman;Aman;Tidak Disarankan
+479;Starbucks Espresso Brownie;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;4 g;370,0;43,0;4,0;21,0;30,0;115;0,0;Tidak Disarankan;Tidak Disarankan;Aman;Tidak Disarankan;Tidak Disarankan
+480;Haverjoy;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;8 g;140,0;25,0;3,0;3,5;0,0;0;8,0;Aman;Aman;Aman;Aman;Aman
+481;Lumpia Ayam;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.50 g;65,0;7,1;3,0;2,6;0,4;124;0,5;Aman;Aman;Aman;Aman;Aman
+482;V-Soy Soya Bean Milk Low Sugar;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2.70 g;56,0;5,2;2,7;2,7;2,2;0;0,0;Aman;Aman;Aman;Aman;Aman
+483;Waluh Balamak;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;45,0;8,1;0,8;0,9;0,0;61;7,9;Aman;Aman;Aman;Aman;Aman
+484;Salak Medan;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;8.50 g;55,0;12,8;0,4;0,2;0,0;39;3,2;Aman;Aman;Aman;Aman;Aman
+485;Rujak Aceh;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0.90 g;82,0;19,7;0,4;0,3;0,0;0;2,4;Aman;Aman;Aman;Aman;Aman
+486;Sukun Tua;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;126,0;24,5;1,6;0,2;0,0;25;1,5;Aman;Aman;Aman;Aman;Aman
+487;Bagea Kenari Manis;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1.30 g;523,0;64,2;3,2;28,2;0,0;74;0,0;Tidak Disarankan;Tidak Disarankan;Aman;Tidak Disarankan;Tidak Disarankan
+488;La Pasta Royale Cheese Bolognese;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;8 g;340,0;64,0;10,0;6,0;10,0;0;8,0;Perlu Hati-hati;Aman;Aman;Aman;Perlu Hati-hati
+489;Nagasari;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2.09 g;154,0;30,3;2,1;2,9;0,0;91;0,0;Aman;Aman;Aman;Aman;Aman
+490;Royco Bumbu Ayam Saus Telur Asin;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;30,0;2,0;1,0;1,5;0,0;50;0,0;Aman;Aman;Aman;Aman;Aman
+491;Minyak Zaitun;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0 g;884,0;0,0;0,0;100,0;0,0;7;0,0;Tidak Disarankan;Tidak Disarankan;Aman;Tidak Disarankan;Tidak Disarankan
+492;Saus Sesame;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;1 g;100,0;4,0;1,0;9,0;0,0;260;0,0;Aman;Aman;Aman;Aman;Aman
+493;San Remo Pasta Sauce Spaghetti (Mentah);TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;3.80 g;457,0;90,0;15,0;2,5;3,1;0;3,8;Tidak Disarankan;Aman;Aman;Perlu Hati-hati;Aman
+494;Bungkil Kelapa;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;38 g;368,0;40,0;23,0;15,0;0,0;0;0,0;Aman;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati;Perlu Hati-hati
+495;Coklat Bubuk;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;15.40 g;311,0;48,9;8,0;4,0;0,0;0;32,6;Aman;Aman;Aman;Aman;Aman
+496;Susu Bubuk Dancow Fullcream;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;0 g;120,0;13,0;5,0;6,0;0,0;90;0,0;Aman;Aman;Aman;Aman;Aman
+497;Sate Pusut;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2.80 g;274,0;13,6;12,9;18,6;0,0;609;0,0;Aman;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan
+498;Kacang Mete/Biji Jambu Monyet;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2 g;616,0;28,7;16,3;48,4;0,0;26;0,9;Tidak Disarankan;Tidak Disarankan;Aman;Tidak Disarankan;Tidak Disarankan
+499;Jukku Pallu Kaloa;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;2.30 g;15,0;8,8;15,2;4,3;0,0;605;0,0;Aman;Tidak Disarankan;Tidak Disarankan;Tidak Disarankan;Perlu Hati-hati
+500;Es Krim Diamond Kacang Hijau;TKPI (Data Sekunder);TKPI 2019 / Nilai Gizi;4 g;220,0;12,0;4,0;11,0;8,0;0;0,0;Perlu Hati-hati;Aman;Aman;Aman;Perlu Hati-hati
